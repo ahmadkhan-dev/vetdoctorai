@@ -1,0 +1,26 @@
+/* Sticky Toolbar */
+.quill-wrapper .ql-toolbar {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background-color: white;
+    /* Ensure content doesn't show through */
+    border-bottom: 1px solid #e5e7eb;
+    /* Tailwind gray-200 */
+}
+
+/* Fixed Height Editor */
+.quill-wrapper .ql-container {
+    height: 500px;
+    /* Fixed height for the editor container */
+    overflow: hidden;
+    /* Prevent container scroll, let editor scroll */
+    font-size: 16px;
+}
+
+.quill-wrapper .ql-editor {
+    height: 100%;
+    overflow-y: auto;
+    /* Enable vertical scrolling */
+}

@@ -1,0 +1,245 @@
+.tools-plans {
+  margin-top: 4.5rem;
+  color: #1c1917;
+  text-align: center;
+}
+
+.tools-plans__kicker {
+  margin: 0 0 0.55rem;
+  color: #a16207;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.tools-plans h2 {
+  margin: 0 auto;
+  max-width: 16ch;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+}
+
+.tools-plans__lead {
+  margin: 0.75rem auto 1.8rem;
+  max-width: 36rem;
+  color: #78716c;
+}
+
+.tools-plans__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.9rem;
+  align-items: stretch;
+  text-align: left;
+  padding-top: 0.8rem;
+}
+
+.tools-plan {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid #efeae4;
+  border-radius: 1.2rem;
+  padding: 1.15rem 1.1rem 1rem;
+}
+
+.tools-plan--featured {
+  background: #fff7f1;
+  border-color: #f3d7c4;
+  box-shadow: 0 16px 40px rgba(232, 113, 25, 0.08);
+}
+
+.tools-plan__popular {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0;
+  background: #e87119;
+  color: #fff;
+  border-radius: 999px;
+  padding: 0.28rem 0.75rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.tools-plan header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.7rem;
+  background: transparent;
+  color: inherit;
+  padding: 0;
+  text-align: left;
+  overflow: visible;
+}
+
+.tools-plan header strong {
+  font-size: 0.95rem;
+}
+
+.tools-plan header span {
+  background: #f4f1ec;
+  color: #78716c;
+  border-radius: 999px;
+  padding: 0.18rem 0.5rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.tools-plan--featured header span {
+  background: #fff;
+  color: #c26112;
+}
+
+.tools-plan__volume {
+  background: #e7f0fb !important;
+  color: #3b6ea5 !important;
+}
+
+.tools-plan__price {
+  margin: 0 0 0.55rem;
+  display: flex;
+  align-items: flex-end;
+  gap: 0.3rem;
+}
+
+.tools-plan__price b {
+  font-size: 2.6rem;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+}
+
+.tools-plan--featured .tools-plan__price b {
+  color: #e87119;
+}
+
+.tools-plan__price em {
+  margin-bottom: 0.25rem;
+  color: #a8a29e;
+  font-style: normal;
+  font-size: 0.85rem;
+}
+
+.tools-plan > p:not(.tools-plan__price):not(.tools-plan__popular) {
+  margin: 0 0 0.9rem;
+  color: #57534e;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  min-height: 4.2em;
+}
+
+.tools-plan ul {
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0.85rem 0 0;
+  border-top: 1px solid #efe4da;
+}
+
+.tools-plan li {
+  position: relative;
+  margin: 0 0 0.45rem;
+  padding-left: 1.15rem;
+  color: #44403c;
+  font-size: 0.88rem;
+}
+
+.tools-plan li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #8f8a84;
+  font-weight: 700;
+}
+
+.tools-plan--featured li::before {
+  content: "◎";
+  color: #e87119;
+}
+
+.tools-plan > a {
+  margin-top: auto;
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 999px;
+  padding: 0.72rem 1rem;
+  background: #f3eee8;
+  color: #44403c;
+  font-weight: 800;
+}
+
+.tools-plan--featured > a {
+  background: #e87119;
+  color: #fff;
+}
+
+.tools-plans__bar {
+  margin-top: 1rem;
+  background: #fff7f1;
+  border-radius: 1rem;
+  padding: 0.85rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  text-align: left;
+}
+
+.tools-plans__bar p {
+  margin: 0;
+  font-weight: 800;
+  font-size: 0.92rem;
+}
+
+.tools-plans__bar span,
+.tools-plans__bar a {
+  color: #78716c;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.tools-plans__bar a {
+  color: #1c1917;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.tools-plans__bar i {
+  color: #178a45;
+  margin-right: 0.35rem;
+}
+
+@media (max-width: 900px) {
+  .tools-plans__grid,
+  .tools-plans__bar {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+
+  .tools-plans h2,
+  .tools-plan > p:not(.tools-plan__price):not(.tools-plan__popular) {
+    max-width: none;
+    min-height: 0;
+  }
+
+  .tools-plan__popular {
+    position: static;
+    transform: none;
+    width: fit-content;
+    margin: 0 auto 0.6rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .tools-plan header {
+    display: flex;
+  }
+}

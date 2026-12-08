@@ -1,0 +1,11 @@
+User-agent: *
+Disallow: /admin
+Disallow: /sign-in
+Disallow: /sign-up
+Disallow: /api
+Disallow: /tools/pet-records
+Allow: /
+Allow: /tools
+Allow: /tools/
+
+Sitemap: https://aivetdoctor.com/sitemap.xml

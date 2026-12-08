@@ -1,0 +1,457 @@
+.tool-page .feature-content > .symptom-checker {
+  grid-column: 1 / -1;
+}
+
+.symptom-checker {
+  --sc-ink: #1c1917;
+  --sc-mut: #6b7280;
+  --sc-pri: #e87119;
+  --sc-pri-soft: #fff1e6;
+  --sc-line: #e8dfd4;
+  --sc-red: #c0392b;
+  --sc-amb: #b8780a;
+  --sc-teal: #1b9aab;
+  width: 100%;
+}
+
+.symptom-checker__panel {
+  background: #fff;
+  border: 1px solid var(--sc-line);
+  border-top: 5px solid var(--sc-pri);
+  border-radius: 1.35rem;
+  padding: 1.75rem 1.6rem 2rem;
+  box-shadow: 0 10px 30px rgba(28, 25, 23, 0.06);
+}
+
+@media (min-width: 768px) {
+  .symptom-checker__panel {
+    padding: 2rem 2.15rem 2.25rem;
+  }
+}
+
+.symptom-checker__intro {
+  margin: 0 0 1.35rem;
+  color: var(--sc-mut);
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.symptom-checker h2 {
+  margin: 1.6rem 0 0.75rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid #f0e9e0;
+  color: #12304a;
+  font-size: 1.05rem;
+  font-weight: 750;
+}
+
+.symptom-checker .sc-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem;
+}
+
+.symptom-checker .sc-field {
+  margin: 0 0 0.9rem;
+}
+
+.symptom-checker .sc-field label,
+.symptom-checker legend {
+  display: block;
+  margin: 0 0 0.4rem;
+  color: #44403c;
+  font-size: 0.88rem;
+  font-weight: 650;
+}
+
+.symptom-checker input,
+.symptom-checker select,
+.symptom-checker textarea {
+  width: 100%;
+  border: 1.5px solid var(--sc-line);
+  border-radius: 0.75rem;
+  background: #fff;
+  padding: 0.75rem 0.85rem;
+  color: var(--sc-ink);
+  font: inherit;
+  outline: none;
+}
+
+.symptom-checker input:focus,
+.symptom-checker select:focus,
+.symptom-checker textarea:focus {
+  border-color: var(--sc-pri);
+  box-shadow: 0 0 0 3px rgba(232, 113, 25, 0.18);
+}
+
+.symptom-checker textarea {
+  min-height: 6rem;
+  resize: vertical;
+}
+
+.symptom-checker fieldset {
+  border: 0;
+  margin: 0 0 0.9rem;
+  padding: 0;
+}
+
+.symptom-checker .sc-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.symptom-checker .sc-choices label {
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+  padding: 0.5rem 0.8rem;
+  border: 1px solid var(--sc-line);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--sc-ink);
+  font-size: 0.88rem;
+  font-weight: 450;
+  cursor: pointer;
+}
+
+.symptom-checker .sc-choices input {
+  width: auto;
+  margin-right: 0.4rem;
+  accent-color: var(--sc-pri);
+}
+
+.symptom-checker .sc-choices label.is-on {
+  background: var(--sc-pri-soft);
+  border-color: var(--sc-pri);
+}
+
+.symptom-checker .sc-choices.sc-red label {
+  border-color: #e7b4ae;
+  background: #fff7f6;
+}
+
+.symptom-checker .sc-choices.sc-red label.is-on {
+  background: #fde1de;
+  border-color: var(--sc-red);
+}
+
+.symptom-checker .sc-flags {
+  background: #fff7f6;
+  border: 1.5px solid #efc1bb;
+  border-radius: 0.9rem;
+  padding: 1rem 1.1rem;
+  margin-bottom: 0.35rem;
+}
+
+.symptom-checker .sc-flags h2 {
+  margin-top: 0;
+  color: var(--sc-red);
+  border-color: #efc1bb;
+}
+
+.symptom-checker .sc-alert {
+  margin-top: 0.85rem;
+  padding: 1rem 1.1rem;
+  border-radius: 0.75rem;
+  background: var(--sc-red);
+  color: #fff;
+  line-height: 1.5;
+}
+
+.symptom-checker .sc-alert b {
+  font-size: 1.05rem;
+}
+
+.symptom-checker .sc-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.symptom-checker .sc-inline {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.symptom-checker .sc-inline select {
+  width: 5.5rem;
+  flex-shrink: 0;
+}
+
+.symptom-checker .sc-med {
+  display: grid;
+  grid-template-columns: 2fr 1.2fr 1.2fr;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.symptom-checker .sc-link {
+  border: 0;
+  background: none;
+  color: var(--sc-pri);
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0.25rem 0;
+}
+
+.symptom-checker .sc-thumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.symptom-checker .sc-thumbs img {
+  width: 4.75rem;
+  height: 4.75rem;
+  object-fit: cover;
+  border-radius: 0.65rem;
+  border: 1px solid var(--sc-line);
+}
+
+.symptom-checker .sc-hint {
+  margin: 0.35rem 0 0;
+  color: var(--sc-mut);
+  font-size: 0.78rem;
+}
+
+.symptom-checker .sc-err {
+  margin: 0.9rem 0;
+  padding: 0.75rem 1rem;
+  border: 1px solid #efb4ad;
+  border-radius: 0.75rem;
+  background: #fdecea;
+  color: #8e2418;
+  font-size: 0.9rem;
+}
+
+.symptom-checker .sc-err ul {
+  margin: 0.4rem 0 0;
+  padding-left: 1.15rem;
+}
+
+.symptom-checker .sc-consent {
+  display: flex;
+  gap: 0.65rem;
+  align-items: flex-start;
+  margin: 1.1rem 0 0.9rem;
+  padding: 0.85rem 0.95rem;
+  border-radius: 0.75rem;
+  background: #f7f4ef;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.symptom-checker .sc-consent input {
+  width: auto;
+  margin-top: 0.2rem;
+  accent-color: var(--sc-pri);
+}
+
+.symptom-checker .sc-go {
+  width: 100%;
+  border: 0;
+  border-radius: 999px;
+  padding: 1rem 1.25rem;
+  background: var(--sc-pri);
+  color: #fff;
+  font-size: 1.02rem;
+  font-weight: 750;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(232, 113, 25, 0.22);
+}
+
+.symptom-checker .sc-go:hover:not(:disabled) {
+  background: #cf5f0f;
+}
+
+.symptom-checker .sc-go:disabled {
+  background: #9aa3b5;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.symptom-checker .sc-small {
+  margin: 0.75rem 0 0;
+  color: #6b778c;
+  font-size: 0.75rem;
+  text-align: center;
+}
+
+.symptom-checker .sc-rhead {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  padding: 1rem 1.25rem;
+  border-radius: 0.9rem 0.9rem 0 0;
+  background: #12304a;
+  color: #fff;
+}
+
+.symptom-checker .sc-rhead b {
+  font-size: 1.1rem;
+}
+
+.symptom-checker .sc-rhead span {
+  color: #a9c7da;
+  font-size: 0.78rem;
+}
+
+.symptom-checker .sc-band {
+  padding: 0.9rem 1.25rem;
+  border: 1.5px solid;
+  border-top: 0;
+  font-weight: 750;
+}
+
+.symptom-checker .sc-band small {
+  display: block;
+  margin-top: 0.2rem;
+  color: var(--sc-ink);
+  font-size: 0.9rem;
+  font-weight: 450;
+}
+
+.symptom-checker .sc-band--m {
+  background: #fff6e0;
+  border-color: #d98e04;
+  color: var(--sc-amb);
+}
+
+.symptom-checker .sc-band--s {
+  background: #fff0e4;
+  border-color: #d35400;
+  color: #b84700;
+}
+
+.symptom-checker .sc-sec {
+  margin: 1.25rem 0 0.5rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  background: #12304a;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.symptom-checker .sc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.symptom-checker .sc-table th {
+  background: #12304a;
+  color: #fff;
+  text-align: left;
+  padding: 0.5rem 0.65rem;
+  font-size: 0.75rem;
+}
+
+.symptom-checker .sc-table td {
+  padding: 0.55rem 0.65rem;
+  border: 1px solid #e1e7f0;
+  vertical-align: top;
+}
+
+.symptom-checker .sc-table tr:nth-child(even) td {
+  background: #f4f7fa;
+}
+
+.symptom-checker .sc-ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.symptom-checker .sc-ol li {
+  margin-bottom: -1px;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid #e1e7f0;
+  border-left: 4px solid var(--sc-teal);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.symptom-checker .sc-ol--sum li {
+  background: #e8f6f8;
+}
+
+.symptom-checker .sc-cta {
+  margin-top: 1.25rem;
+  padding: 0.9rem 1rem;
+  border: 1.5px solid #12304a;
+  border-radius: 0.65rem;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.symptom-checker .sc-cta a {
+  color: var(--sc-teal);
+  font-weight: 750;
+}
+
+.symptom-checker .sc-disc {
+  margin-top: 1.25rem;
+  padding: 0.85rem 0.95rem;
+  border: 1px solid var(--sc-line);
+  border-radius: 0.65rem;
+  background: #f1f5f8;
+  color: #33445a;
+  font-size: 0.8rem;
+  line-height: 1.55;
+}
+
+.symptom-checker .sc-acts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1.1rem;
+}
+
+.symptom-checker .sc-acts button {
+  flex: 1;
+  min-width: 9.5rem;
+  border: 1.5px solid var(--sc-pri);
+  border-radius: 0.75rem;
+  background: #fff;
+  color: var(--sc-pri);
+  padding: 0.75rem;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .symptom-checker .sc-grid,
+  .symptom-checker .sc-two,
+  .symptom-checker .sc-med {
+    grid-template-columns: 1fr;
+  }
+
+  .symptom-checker .sc-inline {
+    flex-wrap: wrap;
+  }
+}
+
+@media print {
+  .tool-hero,
+  .site-nav,
+  .site-nav__spacer,
+  .more-ai-tools,
+  .tool-page__below,
+  .symptom-checker__form,
+  .symptom-checker .sc-acts,
+  footer {
+    display: none !important;
+  }
+
+  .symptom-checker__panel {
+    box-shadow: none;
+    border: 0;
+  }
+}

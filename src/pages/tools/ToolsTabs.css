@@ -1,0 +1,239 @@
+.tool-page {
+  background: #f7f4ef;
+}
+
+.tool-hero {
+  /* Reset global App.css `header` styles (pink/purple gradient) if tag changes */
+  display: block;
+  margin-bottom: 2rem;
+  max-width: 46rem;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  position: static;
+  overflow: visible;
+}
+
+.tool-hero__crumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 1.35rem;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #8a7d70;
+}
+
+.tool-hero__crumb a {
+  color: #8a7d70;
+  text-decoration: none;
+}
+
+.tool-hero__crumb a:hover {
+  color: #2a2420;
+  text-decoration: underline;
+}
+
+.tool-hero__crumb span:last-child {
+  color: #6b6056;
+}
+
+.tool-hero__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 1.1rem;
+  padding: 0.45rem 0.95rem;
+  border: 1px solid #e4ddd3;
+  border-radius: 999px;
+  background: #fff;
+  color: #3f3a35;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.tool-hero__badge-dot {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: #f97316;
+  flex-shrink: 0;
+}
+
+.tool-hero__title {
+  margin: 0 0 0.85rem;
+  color: #121212;
+  font-size: clamp(1.85rem, 5.5vw, 3.6rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.tool-hero__desc {
+  margin: 0;
+  max-width: 40rem;
+  color: #6b7280;
+  font-size: clamp(0.98rem, 2.4vw, 1.12rem);
+  line-height: 1.55;
+}
+
+.tools-tabs {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.1rem;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 2.4rem;
+  padding: 0.38rem;
+  background: #f6f1ea;
+  border-radius: 999px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.tools-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.tools-tabs button {
+  border: 0;
+  background: transparent;
+  color: #5c564f;
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.98rem;
+  line-height: 1;
+  border-radius: 999px;
+  padding: 0.78rem 1.15rem;
+  cursor: pointer;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex: 0 0 auto;
+}
+
+.tools-tabs button.is-active {
+  background: #2a2420;
+  color: #fff;
+}
+
+/* Per-tool page: same cream tabs as /tools, with a second row for tools */
+.tool-page-tabs {
+  padding-top: 1.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.tool-page-tabs .tools-tabs {
+  margin-bottom: 0.75rem;
+}
+
+.tool-page-tabs .tools-tabs--tools {
+  margin-bottom: 0;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  gap: 0;
+  padding: 0.28rem;
+}
+
+.tool-page-tabs .tools-tabs--tools button {
+  font-size: 0.78rem;
+  padding: 0.55rem 0.7rem;
+  flex: 0 0 auto;
+  min-width: max-content;
+  justify-content: center;
+  gap: 0.3rem;
+}
+
+.tool-page-tabs .tools-tabs button i {
+  font-size: 0.9em;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1024px) {
+  .tools-tabs {
+    justify-content: flex-start;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-padding-inline: 0.5rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .tool-hero {
+    margin-bottom: 1.5rem;
+  }
+
+  .tool-hero__crumb {
+    margin-bottom: 1rem;
+    font-size: 0.85rem;
+  }
+
+  .tool-page-tabs .tools-tabs--tools button {
+    font-size: 0.7rem;
+    padding: 0.5rem 0.35rem;
+    gap: 0.2rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .tool-hero__badge {
+    font-size: 0.8rem;
+    padding: 0.38rem 0.8rem;
+  }
+
+  /* Category tabs: 3 on first row, 2 centered on second */
+  .tools-tabs:not(.tools-tabs--tools) {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 1.5rem;
+    padding: 0.4rem;
+    gap: 0.3rem;
+    border-radius: 1.35rem;
+    overflow: visible;
+  }
+
+  .tools-tabs:not(.tools-tabs--tools) button {
+    flex: 1 1 calc(33.333% - 0.3rem);
+    max-width: calc(33.333% - 0.3rem);
+    min-width: 0;
+    justify-content: center;
+    font-size: 0.72rem;
+    padding: 0.6rem 0.3rem;
+    white-space: nowrap;
+  }
+
+  .tool-page-tabs .tools-tabs--tools {
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+
+  .tool-page-tabs .tools-tabs--tools button {
+    flex: 0 0 auto;
+    min-width: max-content;
+    font-size: 0.72rem;
+    padding: 0.55rem 0.7rem;
+  }
+
+  .tool-page-tabs .tools-tabs--tools button span,
+  .tool-page-tabs .tools-tabs--tools button {
+    font-size: 0.72rem;
+  }
+}

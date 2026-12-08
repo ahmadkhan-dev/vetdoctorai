@@ -1,0 +1,78 @@
+.reviews-stats {
+  --rs-orange: #e87119;
+  --rs-ink: #1c1917;
+  --rs-muted: #78716c;
+  --rs-line: #e8dfd4;
+  background: #fff;
+  padding: 0 1.25rem 2.75rem;
+}
+
+.reviews-stats__inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--rs-line);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.reviews-stats__card {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  min-width: 0;
+  padding: 1.15rem 1.2rem;
+  border-radius: 1.15rem;
+  background: #f7f4ef;
+}
+
+.reviews-stats__icon {
+  width: 2.65rem;
+  height: 2.65rem;
+  border-radius: 0.85rem;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  font-size: 1rem;
+}
+
+.reviews-stats__icon--orange {
+  background: #ffe8d4;
+  color: var(--rs-orange);
+}
+
+.reviews-stats__icon--green {
+  background: #dff6e8;
+  color: #16a34a;
+}
+
+.reviews-stats__card strong {
+  display: block;
+  color: var(--rs-ink);
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  font-size: clamp(1.35rem, 2.2vw, 1.7rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+
+.reviews-stats__card p {
+  margin: 0.2rem 0 0;
+  color: var(--rs-muted);
+  font-size: 0.92rem;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+@media (max-width: 860px) {
+  .reviews-stats__inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .reviews-stats {
+    padding: 0 1rem 2rem;
+  }
+}

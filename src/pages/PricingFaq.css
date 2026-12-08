@@ -1,0 +1,138 @@
+.pricing-faq {
+  max-width: 820px;
+  margin: 2.2rem auto 0;
+  color: #1c1917;
+  text-align: center;
+}
+
+.pricing-faq__notice {
+  display: flex;
+  gap: 0.75rem;
+  text-align: left;
+  background: #f7f4ef;
+  border-radius: 1rem;
+  padding: 0.9rem 1rem;
+  margin-bottom: 2.4rem;
+  color: #57534e;
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+
+.pricing-faq__notice span {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  background: #fff;
+  color: #78716c;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.pricing-faq__notice p {
+  margin: 0 0 0.15rem;
+  color: #44403c;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.pricing-faq__kicker {
+  margin: 0 0 0.55rem;
+  color: #a16207;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.pricing-faq h2 {
+  margin: 0;
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.pricing-faq__lead {
+  margin: 0.55rem 0 1.3rem;
+  color: #78716c;
+}
+
+.pricing-faq__list {
+  display: grid;
+  gap: 0.7rem;
+  text-align: left;
+}
+
+.pricing-faq__list article {
+  background: #fff;
+  border: 1px solid #efeae4;
+  border-radius: 0.9rem;
+  overflow: hidden;
+}
+
+.pricing-faq__list button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.95rem 1rem;
+  background: transparent;
+  border: 0;
+  color: #1c1917;
+  font: inherit;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+
+.pricing-faq__list button i {
+  color: #a8a29e;
+  font-size: 0.8rem;
+}
+
+.pricing-faq__list p {
+  margin: 0;
+  padding: 0 1rem 0.95rem;
+  color: #57534e;
+  line-height: 1.5;
+}
+
+.pricing-faq__sales {
+  margin-top: 1rem;
+  padding: 0.7rem 0.7rem 0.7rem 1rem;
+  border: 1px solid #efeae4;
+  border-radius: 1rem;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  text-align: left;
+}
+
+.pricing-faq__sales span {
+  color: #44403c;
+  font-weight: 600;
+}
+
+.pricing-faq__sales a {
+  flex-shrink: 0;
+  background: #e87119;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 999px;
+  padding: 0.65rem 0.95rem;
+  font-weight: 800;
+}
+
+@media (max-width: 700px) {
+  .pricing-faq__sales {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+}

@@ -1,0 +1,272 @@
+/* Navbar Styles */
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.navbar-container.scrolled {
+  padding: 1rem 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo i {
+  font-size: 1.8rem;
+}
+
+.center-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.center-links a {
+  color: var(--dark);
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.center-links a:hover {
+  color: var(--primary);
+}
+
+.center-links a::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--primary);
+  transition: width 0.3s ease;
+}
+
+.center-links a:hover::after {
+  width: 100%;
+}
+
+.right-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.language-dropdown-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.globe-icon {
+  position: absolute;
+  left: 10px;
+  color: var(--dark);
+  opacity: 0.7;
+}
+
+.language-dropdown {
+  padding: 0.5rem 0rem 0.5rem 2rem;
+  border-radius: 2rem;
+  border: none;
+  background: white;
+  color: var(--dark);
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.language-dropdown-wrapper:hover .globe-icon {
+  color: var(--primary);
+}
+
+.language-dropdown-wrapper:hover .language-dropdown {
+  color: var(--primary);
+}
+
+.auth-btn {
+  padding: 0.6rem 1.2rem;
+  border-radius: 2rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.signin-btn {
+  background: var(--primary);
+  color: white;
+  text-decoration: none;
+}
+
+.signin-btn:hover {
+  background: var(--secondary);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(108, 99, 255, 0.3);
+}
+
+.logout-btn {
+  background: white;
+  color: var(--secondary);
+  border: 1px solid var(--secondary);
+}
+
+.logout-btn:hover {
+  background: var(--secondary);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.hamburger {
+  display: none;
+  font-size: 1.5rem;
+  color: var(--dark);
+  cursor: pointer;
+}
+
+.hamburger i {
+  transition: transform 0.3s ease;
+}
+
+/* Mobile Menu */
+.mobile-menu {
+  position: fixed;
+  top: 80px;
+  left: 0;
+  right: 0;
+  background: white;
+  z-index: 999;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.mobile-menu.active {
+  max-height: 400px;
+}
+
+.mobile-menu-content {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.mobile-menu-content a {
+  color: var(--dark);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  transition: color 0.3s ease;
+}
+
+.mobile-menu-content a:hover {
+  color: var(--primary);
+}
+
+.mobile-language-selector {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.mobile-language-selector select {
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  background: white;
+  color: var(--dark);
+  font-family: inherit;
+}
+
+.mobile-auth-btn {
+  padding: 0.8rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  text-align: center;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.mobile-auth-btn:first-of-type {
+  background: var(--primary);
+  color: white;
+}
+
+.mobile-auth-btn:first-of-type:hover {
+  background: var(--secondary);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .center-links {
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .center-links,
+  .right-actions {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .navbar-container {
+    padding: 1rem;
+  }
+
+  .navbar-container.scrolled {
+    padding: 0.8rem 1rem;
+  }
+}
+
+/* Animation for navbar items */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.navbar-container > * {
+  animation: fadeIn 0.5s ease-out;
+}
+
+.navbar-container .logo {
+  animation-delay: 0.1s;
+}
+
+.navbar-container .center-links {
+  animation-delay: 0.2s;
+}
+
+.navbar-container .right-actions {
+  animation-delay: 0.3s;
+}

@@ -1,0 +1,284 @@
+.groom-tool {
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.groom-tool .gr-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0 0 1.1rem;
+  max-width: 100%;
+}
+
+.groom-tool .gr-tab {
+  flex: none;
+  border: 1.5px solid var(--tool-line, #e8dfd4);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--tool-ink, #1c1917);
+  padding: 0.5rem 0.9rem;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 650;
+  cursor: pointer;
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+.groom-tool .gr-tab.is-on {
+  background: var(--tool-orange, #e87119);
+  border-color: var(--tool-orange, #e87119);
+  color: #fff;
+}
+
+.groom-tool fieldset {
+  border: 0;
+  margin: 0 0 1rem;
+  padding: 0;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.groom-tool legend,
+.groom-tool .gr-label {
+  display: block;
+  margin: 0 0 0.4rem;
+  font-size: 0.9rem;
+  font-weight: 650;
+  color: #44403c;
+}
+
+.groom-tool .gr-hint {
+  font-weight: 400;
+  color: var(--tool-muted, #6b7280);
+  font-size: 0.78rem;
+}
+
+.groom-tool .gr-field {
+  margin: 0 0 1rem;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.groom-tool .gr-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  max-width: 100%;
+}
+
+.groom-tool .gr-chip {
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+  padding: 0.45rem 0.8rem;
+  border: 1.5px solid var(--tool-line, #e8dfd4);
+  border-radius: 999px;
+  background: #fff;
+  font-size: 0.82rem;
+  font-weight: 500;
+  cursor: pointer;
+  color: var(--tool-ink, #1c1917);
+  max-width: 100%;
+  box-sizing: border-box;
+  white-space: normal;
+  line-height: 1.25;
+}
+
+.groom-tool .gr-chip input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.groom-tool .gr-chip.is-on {
+  background: #fff1e6;
+  border-color: var(--tool-orange, #e87119);
+  color: #9a4b10;
+  font-weight: 650;
+}
+
+.groom-tool .gr-species .gr-chip {
+  padding: 0.55rem 0.95rem;
+  font-size: 0.9rem;
+}
+
+.groom-tool .gr-err {
+  color: #b42318;
+  font-size: 0.78rem;
+  margin-top: 0.25rem;
+}
+
+.groom-tool .gr-meter {
+  height: 6px;
+  background: #fff1e6;
+  border-radius: 9px;
+  overflow: hidden;
+  margin: 0.15rem 0 0.9rem;
+}
+
+.groom-tool .gr-meter > i {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, #e87119, #f4a261);
+  transition: width 0.3s;
+}
+
+.groom-tool .gr-up {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+
+.groom-tool .gr-up-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.6rem 0.95rem;
+  border: 1.5px dashed var(--tool-orange, #e87119);
+  border-radius: 0.75rem;
+  color: var(--tool-orange, #e87119);
+  font-weight: 650;
+  font-size: 0.85rem;
+  cursor: pointer;
+  background: #fff1e6;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+.groom-tool .gr-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.groom-tool .gr-thumb {
+  width: 4rem;
+  height: 4rem;
+  object-fit: cover;
+  border-radius: 0.65rem;
+  border: 1px solid var(--tool-line, #e8dfd4);
+  flex-shrink: 0;
+}
+
+.groom-tool .gr-sec {
+  border: 1.5px solid var(--tool-line, #e8dfd4);
+  border-radius: 0.65rem;
+  background: #fff;
+  padding: 0.45rem 0.75rem;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.groom-tool .gr-reset {
+  display: block;
+  width: 100%;
+  margin-top: 0.65rem;
+  border: 0;
+  background: none;
+  color: var(--tool-muted, #6b7280);
+  font: inherit;
+  font-size: 0.8rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.groom-tool input[type="text"],
+.groom-tool textarea {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.groom-tool table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 900px) {
+  .tool-page .feature-card.groom-tool {
+    padding: 1.25rem 1rem !important;
+    overflow: visible;
+  }
+
+  .groom-tool .gr-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.45rem;
+  }
+
+  .groom-tool .gr-tab {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+    white-space: normal;
+    line-height: 1.25;
+    padding: 0.55rem 0.5rem;
+    font-size: 0.78rem;
+    min-height: 2.6rem;
+  }
+
+  .groom-tool .gr-chip {
+    font-size: 0.78rem;
+    padding: 0.42rem 0.7rem;
+  }
+
+  .groom-tool .gr-species {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.4rem;
+  }
+
+  .groom-tool .gr-species .gr-chip {
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+    font-size: 0.85rem;
+    padding: 0.55rem 0.5rem;
+  }
+
+  .groom-tool .gr-up-btn {
+    width: 100%;
+    min-height: 2.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .tool-page .feature-card.groom-tool {
+    padding: 1.1rem 0.85rem !important;
+    border-radius: 1.1rem !important;
+  }
+
+  .groom-tool h3 {
+    font-size: 1.05rem !important;
+  }
+
+  .groom-tool .gr-tabs {
+    gap: 0.35rem;
+  }
+
+  .groom-tool .gr-tab {
+    font-size: 0.72rem;
+    padding: 0.5rem 0.35rem;
+  }
+
+  .groom-tool .gr-chip {
+    font-size: 0.74rem;
+    padding: 0.4rem 0.6rem;
+  }
+
+  .groom-tool .gr-species .gr-chip {
+    font-size: 0.8rem;
+  }
+}

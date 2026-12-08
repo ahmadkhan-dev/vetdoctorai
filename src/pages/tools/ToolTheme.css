@@ -1,0 +1,795 @@
+/* Cream + orange theme for every tool page (matches product UI mock). */
+
+.tool-page {
+  --tool-ink: #1c1917;
+  --tool-muted: #6b7280;
+  --tool-cream: #f7f4ef;
+  --tool-panel: #fff5ee;
+  --tool-orange: #e87119;
+  --tool-orange-dark: #cf5f0f;
+  --tool-orange-soft: #fff1e6;
+  --tool-orange-ring: rgba(232, 113, 25, 0.18);
+  --tool-line: #e8dfd4;
+  background: var(--tool-cream);
+  color: var(--tool-ink);
+}
+
+/* Parent section: no lavender card wrapper — cream page shows through */
+.tool-page .ai-feature-section {
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+  padding: 0;
+  margin-bottom: 0;
+}
+
+.tool-page .feature-content {
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+/* Text Diagnosis — matches product mock (clean title, orange CTA, sparkles empty state) */
+.tool-page .symptom-analysis-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.tool-page .symptom-analysis-card__title {
+  margin: 0 0 0.15rem;
+  color: var(--tool-ink) !important;
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.tool-page .symptom-analysis-card__field {
+  margin: 0;
+}
+
+.tool-page .symptom-analysis-card__field label {
+  display: block;
+  margin-bottom: 0.45rem;
+  color: #6b7280;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.tool-page .symptom-analysis-card__field select,
+.tool-page .symptom-analysis-card__field input,
+.tool-page .symptom-analysis-card__field textarea {
+  width: 100%;
+  border: 1px solid #d6d3d1;
+  border-radius: 0.75rem;
+  padding: 0.85rem 1rem;
+  background: #fff;
+  color: var(--tool-ink);
+  font-size: 0.98rem;
+  line-height: 1.45;
+}
+
+.tool-page .symptom-analysis-card__field textarea {
+  min-height: 9.5rem;
+  resize: vertical;
+}
+
+.tool-page .symptom-analysis-card__btn {
+  margin-top: 0.35rem;
+  width: 100%;
+  border: 0;
+  border-radius: 999px !important;
+  padding: 1rem 1.25rem;
+  background: var(--tool-orange) !important;
+  color: #fff;
+  font-size: 1.02rem;
+  font-weight: 750;
+  box-shadow: 0 8px 20px var(--tool-orange-ring);
+  cursor: pointer;
+  transition: background 0.15s ease, opacity 0.15s ease;
+}
+
+.tool-page .symptom-analysis-card__btn:hover:not(:disabled) {
+  background: var(--tool-orange-dark) !important;
+}
+
+.tool-page .symptom-analysis-card__btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.tool-page .symptom-analysis-card__btn i {
+  margin-right: 0.4rem;
+}
+
+/* Left input card — roomy padding like original p-6 / md:p-8 */
+.tool-page .feature-card {
+  background: #fff !important;
+  border: 1px solid var(--tool-line) !important;
+  border-left: 1px solid var(--tool-line) !important;
+  border-radius: 1.35rem !important;
+  box-shadow: 0 10px 30px rgba(28, 25, 23, 0.06) !important;
+  padding: 1.5rem !important;
+  height: auto;
+}
+
+@media (min-width: 768px) {
+  .tool-page .feature-card {
+    padding: 2rem !important;
+  }
+}
+
+.tool-page .feature-card:hover {
+  transform: none;
+}
+
+.tool-page .feature-card h3 {
+  color: var(--tool-ink) !important;
+  font-weight: 750;
+}
+
+.tool-page .feature-card h3 i,
+.tool-page .feature-card .text-indigo-600 {
+  color: var(--tool-orange) !important;
+}
+
+.tool-page .feature-card > p {
+  color: var(--tool-muted);
+}
+
+/* Form controls */
+.tool-page .input-group label,
+.tool-page label {
+  color: var(--tool-ink);
+}
+
+.tool-page .input-group input:focus,
+.tool-page .input-group select:focus,
+.tool-page .input-group textarea:focus,
+.tool-page input:focus,
+.tool-page select:focus,
+.tool-page textarea:focus {
+  border-color: var(--tool-orange) !important;
+  box-shadow: 0 0 0 3px var(--tool-orange-ring) !important;
+  outline: none;
+}
+
+.tool-page .btn-primary {
+  background: var(--tool-orange) !important;
+  box-shadow: 0 8px 20px var(--tool-orange-ring) !important;
+  border-radius: 999px !important;
+}
+
+.tool-page .btn-primary:hover:not(.btn-disabled) {
+  background: var(--tool-orange-dark) !important;
+  box-shadow: 0 10px 24px rgba(232, 113, 25, 0.28) !important;
+}
+
+/* Remap common Tailwind indigo accents used across tool JSX */
+.tool-page .bg-indigo-600 {
+  background-color: var(--tool-orange) !important;
+}
+
+.tool-page .hover\:bg-indigo-700:hover {
+  background-color: var(--tool-orange-dark) !important;
+}
+
+.tool-page .text-indigo-600,
+.tool-page .text-indigo-500,
+.tool-page .text-indigo-700,
+.tool-page .text-indigo-800 {
+  color: var(--tool-orange) !important;
+}
+
+.tool-page .bg-indigo-50 {
+  background-color: var(--tool-orange-soft) !important;
+}
+
+.tool-page .border-indigo-100,
+.tool-page .border-indigo-500 {
+  border-color: #f2c7a3 !important;
+}
+
+.tool-page .hover\:border-indigo-500:hover {
+  border-color: var(--tool-orange) !important;
+}
+
+.tool-page .ring-indigo-500:focus,
+.tool-page .focus\:ring-indigo-500:focus {
+  --tw-ring-color: var(--tool-orange-ring) !important;
+}
+
+/* Upload dropzone */
+.tool-page .file-upload {
+  background: var(--tool-panel) !important;
+  border: 1.5px dashed var(--tool-orange) !important;
+  border-radius: 1.1rem !important;
+  color: var(--tool-ink);
+}
+
+.tool-page .file-upload:hover,
+.tool-page .file-upload.is-active {
+  background: var(--tool-orange-soft) !important;
+  border-color: var(--tool-orange) !important;
+}
+
+.tool-page .file-upload .upload-icon-wrap {
+  width: 3.25rem;
+  height: 3.25rem;
+  margin: 0 auto 0.9rem;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  background: var(--tool-orange-soft);
+  color: var(--tool-orange);
+  font-size: 1.15rem;
+}
+
+.tool-page .file-upload .upload-text {
+  color: var(--tool-ink) !important;
+  font-weight: 700;
+}
+
+.tool-page .file-upload .upload-hint {
+  color: var(--tool-muted) !important;
+}
+
+/* Right result / empty panel */
+.tool-page .ai-response-card {
+  position: relative !important;
+  top: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  width: auto !important;
+  min-height: 400px;
+  background: #fff !important;
+  border: 1px solid var(--tool-line) !important;
+  border-radius: 1.35rem !important;
+  box-shadow: 0 10px 30px rgba(28, 25, 23, 0.06) !important;
+  padding: 1.5rem !important;
+}
+
+@media (min-width: 768px) {
+  .tool-page .ai-response-card {
+    padding: 2rem !important;
+  }
+}
+
+.tool-page .ai-response-card.is-empty {
+  background: var(--tool-panel) !important;
+  border: 1.5px dashed #f0b07a !important;
+  border-radius: 1.5rem !important;
+  box-shadow: none !important;
+}
+
+.tool-page .ai-response-placeholder {
+  color: var(--tool-muted);
+}
+
+.tool-page .ai-response-placeholder .placeholder-icon-wrap {
+  width: 3.25rem;
+  height: 3.25rem;
+  margin: 0 auto 1rem;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  background: #ffe8d6;
+  color: var(--tool-orange);
+  font-size: 1.15rem;
+}
+
+.tool-page .ai-response-placeholder h4 {
+  margin: 0 0 0.55rem;
+  color: var(--tool-ink) !important;
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.tool-page .ai-response-placeholder p {
+  margin: 0;
+  color: var(--tool-muted) !important;
+  max-width: 20rem;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.tool-page .ai-response h3,
+.tool-page .ai-response-content h2,
+.tool-page .ai-response-content h3,
+.tool-page .ai-response-content h4 {
+  color: var(--tool-ink) !important;
+}
+
+.tool-page .ai-response-content h4 {
+  border-left-color: var(--tool-orange) !important;
+}
+
+/* Primary analyze buttons → pill orange */
+.tool-page button.bg-indigo-600,
+.tool-page .tool-analyze-btn {
+  border-radius: 999px !important;
+  background-color: var(--tool-orange) !important;
+  box-shadow: 0 8px 18px var(--tool-orange-ring) !important;
+}
+
+.tool-page button.bg-indigo-600:hover:not(:disabled),
+.tool-page .tool-analyze-btn:hover:not(:disabled) {
+  background-color: var(--tool-orange-dark) !important;
+}
+
+/* Secondary / clear buttons */
+.tool-page button.border-gray-300 {
+  border-radius: 999px !important;
+  background: #fff;
+}
+
+/* About / rich content soft accents */
+.tool-page .bg-indigo-50 {
+  background-color: var(--tool-orange-soft) !important;
+}
+
+.tool-page .text-indigo-100 {
+  color: rgba(255, 245, 238, 0.92) !important;
+}
+
+/* More AI tools — same-category cards at bottom of tool pages */
+.more-ai-tools {
+  margin-top: 1rem;
+  padding-top: 0.5rem;
+}
+
+.more-ai-tools__title {
+  margin: 0 0 1.35rem;
+  color: var(--tool-ink);
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.more-ai-tools__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.1rem;
+}
+
+.more-ai-tools__card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 100%;
+  padding: 1.35rem 1.3rem 1.25rem;
+  background: #fff;
+  border: 1px solid var(--tool-line);
+  border-radius: 1.15rem;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.more-ai-tools__card:hover {
+  border-color: #f2c7a3;
+  box-shadow: 0 10px 28px rgba(28, 25, 23, 0.06);
+}
+
+.more-ai-tools__icon {
+  width: 2.6rem;
+  height: 2.6rem;
+  margin-bottom: 1rem;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  background: var(--tool-orange-soft);
+  color: var(--tool-orange);
+  font-size: 0.95rem;
+}
+
+.more-ai-tools__card h3 {
+  margin: 0 0 0.45rem;
+  color: var(--tool-ink);
+  font-size: 1.15rem;
+  font-weight: 750;
+  line-height: 1.25;
+}
+
+.more-ai-tools__card p {
+  margin: 0 0 1.15rem;
+  color: var(--tool-muted);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  flex: 1;
+}
+
+.more-ai-tools__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--tool-orange);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.more-ai-tools__cta i {
+  font-size: 0.78rem;
+}
+
+@media (max-width: 1100px) {
+  .more-ai-tools__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .more-ai-tools__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .more-ai-tools__title {
+    font-size: 1.55rem;
+  }
+}
+
+/* Shared content panels (How it works / When to use / FAQ) */
+.tool-panel {
+  margin-top: 2.5rem;
+  padding: 2rem 1.75rem;
+  background: #fff;
+  border: 1px solid var(--tool-line);
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 24px rgba(28, 25, 23, 0.04);
+}
+
+@media (min-width: 768px) {
+  .tool-panel {
+    padding: 2.5rem 2.75rem;
+  }
+}
+
+.tool-panel__title {
+  margin: 0 0 0.45rem;
+  color: var(--tool-ink);
+  font-size: clamp(1.5rem, 2.5vw, 1.85rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.tool-panel__lead {
+  margin: 0 0 1.6rem;
+  color: var(--tool-muted);
+  font-size: 1.02rem;
+  line-height: 1.5;
+}
+
+.tool-howto {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.tool-howto__card {
+  padding: 1.25rem;
+  background: #f6f3ef;
+  border-radius: 1rem;
+}
+
+.tool-howto__num {
+  width: 2.4rem;
+  height: 2.4rem;
+  margin-bottom: 0.85rem;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  background: var(--tool-orange);
+  color: #fff;
+  font-weight: 800;
+}
+
+.tool-howto__card h3 {
+  margin: 0 0 0.4rem;
+  color: var(--tool-ink);
+  font-size: 1.05rem;
+  font-weight: 750;
+}
+
+.tool-howto__card p {
+  margin: 0;
+  color: #4b5563;
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.tool-usecases {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.tool-usecases__card {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  padding: 1.15rem 1.2rem;
+  background: #f3f1ed;
+  border-radius: 0.95rem;
+}
+
+.tool-usecases__card > i {
+  margin-top: 0.15rem;
+  color: #22a06b;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+
+.tool-usecases__card h3 {
+  margin: 0;
+  color: var(--tool-ink);
+  font-size: 1.02rem;
+  font-weight: 750;
+  line-height: 1.3;
+}
+
+.tool-usecases__card p {
+  margin: 0.35rem 0 0;
+  color: #4b5563;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.tool-faq {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.tool-faq__item {
+  border: 1px solid #e6e0d8;
+  border-radius: 0.9rem;
+  background: #f3f1ed;
+  overflow: hidden;
+}
+
+.tool-faq__item.is-open {
+  background: #fff;
+}
+
+.tool-faq__q {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.15rem;
+  border: 0;
+  background: transparent;
+  color: var(--tool-ink);
+  text-align: left;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  font-size: 0.98rem;
+  line-height: 1.35;
+}
+
+.tool-faq__q:hover {
+  background: rgba(255, 255, 255, 0.45);
+}
+
+.tool-faq__q i {
+  color: var(--tool-orange);
+  font-size: 0.85rem;
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.tool-faq__q i.is-open {
+  transform: rotate(180deg);
+}
+
+.tool-faq__a {
+  padding: 0 1.15rem 1.1rem;
+  color: #4b5563;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  border-top: 1px solid #ece7e0;
+  padding-top: 0.9rem;
+}
+
+@media (max-width: 1024px) {
+  .tool-howto {
+    grid-template-columns: 1fr;
+  }
+
+  .tool-page .feature-content {
+    grid-template-columns: 1fr !important;
+  }
+
+  .tool-page__shell {
+    padding: 1.1rem 1rem 2.5rem;
+  }
+
+  .tool-page .tool-hero__title {
+    font-size: clamp(1.85rem, 5.5vw, 3rem);
+    max-width: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .tool-page .feature-card,
+  .tool-page .ai-response-card {
+    padding: 1.5rem 1.25rem !important;
+    border-radius: 1.15rem !important;
+  }
+
+  .tool-page .ai-response-card {
+    min-height: 0;
+  }
+
+  .tool-page .file-upload {
+    padding: 1.25rem 1rem !important;
+  }
+
+  .tool-usecases {
+    grid-template-columns: 1fr;
+  }
+
+  .tool-panel {
+    margin-top: 1.75rem;
+    padding: 1.5rem 1.15rem;
+    border-radius: 1.15rem;
+  }
+
+  .tool-howto__card,
+  .tool-usecases__card {
+    padding: 1.05rem 1rem;
+  }
+
+  .more-ai-tools__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .tool-page .feature-content {
+    gap: 1rem;
+  }
+
+  .tool-page .feature-card h3 {
+    font-size: 1.1rem !important;
+  }
+
+  .tool-page .file-upload .upload-icon-wrap {
+    width: 2.75rem;
+    height: 2.75rem;
+    font-size: 1rem;
+  }
+
+  .tool-faq__q {
+    font-size: 0.92rem;
+    padding: 0.9rem 1rem;
+  }
+
+  .tool-faq__a {
+    padding: 0 1rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .tool-page__shell {
+    padding: 0.85rem 0.85rem 2rem;
+  }
+
+  .tool-page .tool-hero {
+    margin-bottom: 1.35rem;
+  }
+
+  .tool-page .tool-hero__desc {
+    font-size: 0.95rem;
+  }
+
+  .tool-page input,
+  .tool-page select,
+  .tool-page textarea,
+  .tool-page button {
+    max-width: 100%;
+  }
+
+  .tool-page table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* One shared shell so hero/form cards and lower panels share the same edges */
+.tool-page__shell {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  padding: 1.25rem 1.25rem 3rem;
+  box-sizing: border-box;
+}
+
+@media (min-width: 768px) {
+  .tool-page__shell {
+    padding: 1.75rem 1.5rem 3.5rem;
+  }
+}
+
+.tool-page .ai-features-container {
+  max-width: none !important;
+  width: 100%;
+  margin: 0 !important;
+  padding: 0 0 1.75rem !important;
+}
+
+.tool-page__below {
+  width: 100%;
+  padding: 0;
+}
+
+.tool-page__below--tools {
+  padding-top: 0.5rem;
+  padding-bottom: 1rem;
+}
+
+.tool-page .tool-hero {
+  max-width: none;
+  margin-bottom: 2rem;
+}
+
+.tool-page .tool-hero__title {
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+  max-width: 18ch;
+}
+
+.tool-page .tool-hero__desc {
+  max-width: 36rem;
+  margin-top: 0.15rem;
+}
+
+.tool-page .feature-content {
+  gap: 1.35rem;
+}
+
+.tool-page .feature-card,
+.tool-page .ai-response-card {
+  border-radius: 1.5rem !important;
+}
+
+@media (min-width: 901px) {
+  .tool-page .feature-card,
+  .tool-page .ai-response-card {
+    min-height: 28rem;
+  }
+}
+
+.tool-page .feature-card {
+  padding: 2rem 1.85rem !important;
+}
+
+@media (min-width: 768px) {
+  .tool-page .feature-card,
+  .tool-page .ai-response-card {
+    padding: 2.25rem 2rem !important;
+  }
+}
+
+/* Prevent horizontal bleed on tool pages */
+.tool-page,
+.tool-page .feature-content {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.tool-page img,
+.tool-page video,
+.tool-page canvas,
+.tool-page pre {
+  max-width: 100%;
+}

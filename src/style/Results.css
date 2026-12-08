@@ -1,0 +1,85 @@
+/* Results Section */
+.results-section {
+  background: white;
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  margin-bottom: 2rem;
+}
+
+.results-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.result-pet-icon {
+  width: 40px;
+  height: 40px;
+  margin-right: 1rem;
+}
+
+.health-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.health-card {
+  background: var(--light);
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.health-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.health-card h3 {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.8rem;
+  color: var(--primary);
+  font-size: 1.1rem;
+}
+
+.health-card i {
+  margin-right: 0.6rem;
+  font-size: 1.1rem;
+}
+/* Media Queries */
+@media (min-width: 480px) {
+  .nav-links {
+    gap: 1.2rem;
+  }
+
+  .gallery-controls select,
+  .gallery-controls input {
+    flex: 1 1 calc(50% - 0.4rem);
+    min-width: calc(50% - 0.4rem);
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .health-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .image-preview img {
+    width: 100%; /* Full width of the container */
+    max-width: 500px; /* Prevents it from growing too large */
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(255, 0, 100, 0.6);
+    border: 2px solid #ff0066;
+    display: block;
+    margin: 10px auto;
+    transition: transform 0.3s ease;
+  }
+}

@@ -1,0 +1,265 @@
+.tool-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 2.6rem;
+}
+
+.tool-groups__empty {
+  margin: 0;
+  text-align: center;
+  color: #78716c;
+}
+
+.tool-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  margin: 0 0 1.15rem;
+}
+
+.tool-group__icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: #f97316;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  font-size: 1rem;
+}
+
+.tool-group h2 {
+  margin: 0;
+  font-size: 1.55rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #1c1917;
+}
+
+.tool-group p {
+  margin: 0.2rem 0 0;
+  max-width: 40rem;
+  color: #78716c;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.tool-group__count {
+  margin-left: auto;
+  background: #f4f0ea;
+  color: #78716c;
+  border-radius: 999px;
+  padding: 0.38rem 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.tool-board {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.tool-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 248px;
+  background: #fff;
+  border: 1px solid #f1eeea;
+  border-radius: 22px;
+  padding: 1.15rem 1.15rem 1rem;
+  box-shadow: 0 1px 2px rgba(28, 25, 23, 0.04);
+  text-decoration: none;
+  color: inherit;
+}
+
+.tool-card:hover {
+  box-shadow: 0 12px 28px rgba(28, 25, 23, 0.07);
+}
+
+.tool-card__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-bottom: 0.95rem;
+}
+
+.tool-card__icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-size: 1.05rem;
+  flex-shrink: 0;
+}
+
+.tool-card__icon.tone-peach {
+  background: #fde8d8;
+  color: #e07a3d;
+}
+
+.tool-card__icon.tone-sand {
+  background: #f3efe9;
+  color: #8a8178;
+}
+
+.tool-card__icon.tone-blue {
+  background: #e7f0fb;
+  color: #5b8def;
+}
+
+.tool-card__badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.35rem;
+}
+
+.tool-badge {
+  border-radius: 999px;
+  padding: 0.28rem 0.55rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.tool-badge--mint {
+  background: #e7f8ef;
+  color: #3d9a6a;
+}
+
+.tool-badge--sand {
+  background: #f6f1ea;
+  color: #a08a62;
+}
+
+.tool-badge--orange {
+  background: #fff1e6;
+  color: #e07a2f;
+}
+
+.tool-badge--sky {
+  background: #eaf3ff;
+  color: #5b8fd6;
+}
+
+.tool-card h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #1c1917;
+  line-height: 1.25;
+}
+
+.tool-card p {
+  margin: 0;
+  color: #8a847c;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.tool-card__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  margin-top: auto;
+  padding-top: 1.1rem;
+}
+
+.tool-card__meta {
+  color: #a8a29e;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.tool-card__meta.is-accent {
+  color: #e07a2f;
+  font-weight: 700;
+}
+
+.tool-card__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: #f6f3ef;
+  color: #44403c;
+  border-radius: 999px;
+  padding: 0.48rem 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.tool-card__cta i {
+  font-size: 0.68rem;
+}
+
+.tool-card__cta.is-primary {
+  background: #f97316;
+  color: #fff;
+}
+
+@media (max-width: 1024px) {
+  .tool-board {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tool-group {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .tool-group__count {
+    margin-left: 0;
+  }
+
+  .tool-card {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .tool-group {
+    flex-wrap: wrap;
+    gap: 0.65rem;
+  }
+
+  .tool-group h2 {
+    font-size: 1.3rem;
+  }
+
+  .tool-group__count {
+    margin-left: 0;
+    width: 100%;
+    text-align: center;
+  }
+
+  .tool-board {
+    grid-template-columns: 1fr;
+  }
+
+  .tool-card {
+    min-height: 0;
+    padding: 1rem 1rem 0.9rem;
+    border-radius: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .tool-groups {
+    gap: 1.75rem;
+  }
+
+  .tool-group__icon {
+    width: 36px;
+    height: 36px;
+    font-size: 0.9rem;
+  }
+}
