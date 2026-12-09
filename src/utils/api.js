@@ -4,7 +4,7 @@ import axios from "axios";
 // the Node backend on the same host, so this is the canonical production base.
 const baseUrl = process.env.REACT_APP_API_BASE_URL || "/api";
 // const baseUrl='http://localhost:5000/api'
-// const gptAiKey = process.env.REACT_APP_GEMINI_API_KEY;
+const gptAiKey = process.env.REACT_APP_GEMINI_API_KEY;
 
 export const analyzeFile = async (formData, onChunk = null) => {
   const hasImage = formData.has("image") || formData.has("skinImage");

@@ -33,7 +33,7 @@ function Hero() {
 
         <div className="home-hero__actions">
           <Link className="home-hero__btn home-hero__btn--primary" to="/tools">
-            Analyze Symptoms →
+            Explore All Tools →
           </Link>
           <Link className="home-hero__btn home-hero__btn--ghost" to="/pricing">
             Explore Plans →

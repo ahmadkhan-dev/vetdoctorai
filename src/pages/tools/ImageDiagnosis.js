@@ -661,7 +661,7 @@ ${JSON.stringify(d, null, 2)}`;
                   {chosen.map((c, i) => (
                     <div className="sk-preview" key={`${c.file.name}-${i}`}>
                       <div className="sk-pm">
-                        <img src={c.url} alt={`Uploaded skin ${i + 1}`} />
+                        <img src={c.url} alt={`Uploaded skin photo ${i + 1}`} />
                         <div className="sk-pname">
                           {c.file.name} · {(c.file.size / 1048576).toFixed(1)} MB
                           {c.w ? ` · ${c.w}×${c.h} px` : ""}

@@ -137,9 +137,9 @@ const parseResponseHtmlToBlocks = (html) => {
     .filter(Boolean)
     .map((line) => {
       if (line.startsWith("\u0001H\u0001")) return { type: "heading", text: line.slice(2) };
-      if (line.startsWith("\u0001B\u0001")) return { type: "bullet", text: line.slice(2).replace(new RegExp("\\u0002", "g"), "") };
+      if (line.startsWith("\u0001B\u0001")) return { type: "bullet", text: line.slice(2).replace(/\u0002/g, "") };
       const hadBold = line.includes("\u0002");
-      const plain = line.replace(new RegExp("\\u0002", "g"), "");
+      const plain = line.replace(/\u0002/g, "");
       // A short, bold-marked line (e.g. "1. Possible Diagnostic Condition:")
       // reads as a section subheading in these AI responses; long ones are
       // body text that merely contains a bold word or two.

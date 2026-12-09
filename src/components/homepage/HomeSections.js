@@ -75,27 +75,7 @@ const PLANS = [
   },
 ];
 
-const FAQS = [
-  {
-    q: "Can AI Vet Doctor replace an in-person emergency clinic?",
-    a: "AI Vet Doctor provides initial triage, urgency classification, and educational guidance. In life-threatening emergencies (such as difficulty breathing, severe trauma, or unconsciousness), we immediately direct you to the nearest open emergency veterinary hospital.",
-  },
-  {
-    q: "How accurate is the AI symptom and image diagnosis?",
-    a: "The tools are built for fast educational triage, not a final diagnosis. Photo and symptom checks help you judge urgency and what to monitor, then share a summary with your veterinarian.",
-  },
-  {
-    q: "What animal species are supported?",
-    a: "Dogs, cats, horses, birds, and many other companion and small animals are supported across the symptom, image, and records tools.",
-  },
-  {
-    q: "Are my pet's medical photos and records private and secure?",
-    a: "Photos and records are tied to your account and used to run the check you requested. They are not sold, and you can download or keep a summary for your own vet.",
-  },
-];
-
 function HomeSections() {
-  const [openFaq, setOpenFaq] = useState(0);
   const [reviews, setReviews] = useState([]);
   const [reviewIndex, setReviewIndex] = useState(0);
 
@@ -125,15 +105,10 @@ function HomeSections() {
         <div className="home-tools__head">
           <div>
             <p className="home-kicker">AI Diagnostic Tools</p>
-            <h2>
-              Choose the AI tool
-              <br />
-              your pet needs now
-            </h2>
+            <h2>Choose the AI tool your pet needs now</h2>
           </div>
           <p>
-            Start with an instant symptom scan, or run visual diagnosis across 19+ veterinary AI
-            modules.
+            Start with an instant symptom scan, or run visual diagnosis across 19+ veterinary AI modules.
           </p>
         </div>
         <div className="home-tool-list">
@@ -168,13 +143,7 @@ function HomeSections() {
       <section className="home-block home-answers">
         <div className="home-answers__main">
           <p className="home-kicker">Why AI Vet Doctor</p>
-          <h2>
-            Immediate answers
-            <br />
-            when your pet
-            <br />
-            needs care
-          </h2>
+          <h2>Immediate answers when your pet needs care</h2>
           <div className="home-answers__cards">
             <article className="home-answer-card">
               <span className="home-answer-card__icon" aria-hidden="true">
@@ -353,37 +322,6 @@ function HomeSections() {
         )}
       </section>
 
-      <section className="home-block home-faq">
-        <div className="home-faq__head">
-          <div>
-            <p className="home-kicker">FAQ</p>
-            <h2>
-              Good to know
-              <br />
-              before booking
-            </h2>
-          </div>
-          <p>A few practical answers for first-time guests and regular daycare pups.</p>
-        </div>
-        <div className="home-faq__list">
-          {FAQS.map((item, index) => {
-            const open = openFaq === index;
-            return (
-              <div key={item.q} className={`home-faq__item${open ? " is-open" : ""}`}>
-                <button
-                  type="button"
-                  aria-expanded={open}
-                  onClick={() => setOpenFaq(open ? -1 : index)}
-                >
-                  {item.q}
-                  <span aria-hidden="true">{open ? "▴" : "▾"}</span>
-                </button>
-                {open && <p>{item.a}</p>}
-              </div>
-            );
-          })}
-        </div>
-      </section>
     </div>
   );
 }

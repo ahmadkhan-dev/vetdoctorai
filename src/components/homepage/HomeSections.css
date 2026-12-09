@@ -60,18 +60,22 @@
 
 .home-answers {
   display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  gap: 3.5rem;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 1.25rem;
   align-items: start;
   max-width: 1180px;
+  padding-top: 1.25rem;
+  padding-bottom: 0.5rem;
 }
 
 .home-answers h2 {
-  max-width: 12ch;
+  max-width: none;
   margin-bottom: 1.6rem;
-  font-size: clamp(2.4rem, 4.6vw, 3.55rem);
+  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
   font-weight: 800;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+  white-space: nowrap;
 }
 
 .home-answers__cards {
@@ -147,19 +151,24 @@
 }
 
 .home-tools__head h2 {
-  max-width: 12ch;
-  font-size: clamp(2.2rem, 4.2vw, 3.2rem);
+  max-width: none;
+  margin: 0;
+  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
   font-weight: 800;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+  white-space: nowrap;
 }
 
 .home-tools__head > p {
-  margin: 0 0 0.35rem auto;
-  max-width: 16.5rem;
+  margin: 0 0 0.15rem auto;
+  max-width: none;
+  flex: 0 1 auto;
   text-align: right;
   color: #6f675f;
-  font-size: 0.98rem;
-  line-height: 1.55;
+  font-size: clamp(0.78rem, 1.05vw, 0.92rem);
+  line-height: 1.4;
+  white-space: nowrap;
 }
 
 .home-tool-list {
@@ -258,6 +267,10 @@
   line-height: 1.5;
 }
 
+.home-tools {
+  padding-bottom: 1.25rem;
+}
+
 .home-tools__cta {
   display: flex;
   justify-content: center;
@@ -279,18 +292,19 @@
 .home-pocket {
   background: #fff;
   max-width: 1120px;
+  padding-top: 0.75rem;
 }
 
 .home-pocket__intro {
   text-align: center;
-  margin-bottom: 1.6rem;
+  margin-bottom: 1.25rem;
 }
 
 .home-pocket__paws {
   display: block;
-  width: 34px;
-  height: 78px;
-  margin: 0 auto 0.85rem;
+  width: 28px;
+  height: 36px;
+  margin: 0 auto 0.45rem;
   object-fit: cover;
   object-position: center;
   mix-blend-mode: screen;
@@ -930,10 +944,16 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .home-answers h2,
+  .home-answers h2 {
+    max-width: none;
+    font-size: clamp(1.25rem, 3.8vw, 1.65rem);
+    white-space: normal;
+  }
+
   .home-tools__head h2 {
     max-width: none;
-    font-size: clamp(1.85rem, 5vw, 2.75rem);
+    font-size: clamp(1.25rem, 3.8vw, 1.65rem);
+    white-space: normal;
   }
 
   .home-answers__side p,
@@ -943,6 +963,11 @@
     margin-left: 0;
     text-align: left;
     max-width: none;
+  }
+
+  .home-tools__head > p {
+    white-space: normal;
+    font-size: 0.88rem;
   }
 
   .home-reviews__head,

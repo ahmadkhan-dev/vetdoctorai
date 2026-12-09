@@ -1,13 +1,9 @@
-import { lazy, Suspense } from "react";
 import Navbar from "../components/Navbar";
 import HomeFooter from "../components/homepage/HomeFooter";
 import "../App.css";
 import Hero from "../components/homepage/Hero";
 import HomeSections from "../components/homepage/HomeSections";
 import { Helmet } from "react-helmet-async";
-
-// Heavy symptom tool UI — defer until after first paint
-const AIFeaturesSection = lazy(() => import("../components/AIFeaturesSection"));
 
 const Dashboard = () => {
   return (
@@ -77,48 +73,6 @@ const Dashboard = () => {
         <Navbar />
         <Hero />
         <HomeSections />
-        <section className="home-check" aria-label="Check symptoms">
-          <div className="home-check__head">
-            <div>
-              <p className="home-kicker">Instant triage</p>
-              <h2>
-                Check your pet&apos;s
-                <br />
-                symptoms now
-              </h2>
-            </div>
-            <p>Get instant AI triage and veterinarian-backed guidance in less than 60 seconds.</p>
-          </div>
-
-          <div className="home-check__panel">
-            <div className="home-check__photo">
-              <img src="/images/home-pocket-dogs.png" alt="Dogs playing outdoors" loading="lazy" decoding="async" />
-              <p>Instant AI Symptom Assessment for your pet.</p>
-            </div>
-            <div className="home-symptom-tool">
-              <Suspense fallback={<div className="p-8 text-center text-stone-500">Loading symptom checker…</div>}>
-                <AIFeaturesSection />
-              </Suspense>
-            </div>
-          </div>
-
-          <div className="home-check__notes">
-            <article>
-              <span aria-hidden="true"><i className="fas fa-envelope" /></span>
-              <div>
-                <strong>Emergency &amp; support</strong>
-                <p>support@aivetdoctor.com</p>
-              </div>
-            </article>
-            <article>
-              <span aria-hidden="true"><i className="fas fa-clock" /></span>
-              <div>
-                <strong>Availability</strong>
-                <p>Global 24/7 AI Veterinary Assistance</p>
-              </div>
-            </article>
-          </div>
-        </section>
         <HomeFooter />
       </div>
     </div>
