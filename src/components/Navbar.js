@@ -5,6 +5,7 @@ import { useTranslationContext } from "../context/TranslationContext";
 import "./Navbar.css";
 
 const LINKS = [
+  { label: "Home", to: "/" },
   { label: "About", to: "/about-us" },
   { label: "AI Tools", to: "/tools" },
   { label: "Pricing", to: "/pricing" },
@@ -17,7 +18,8 @@ function Navbar() {
   const { setLanguage: setDynamicLanguage } = useTranslationContext();
   const navigate = useNavigate();
   const location = useLocation();
-  const overlayHero = location.pathname === "/" || location.pathname === "/tools" || location.pathname === "/pricing";
+  const path = location.pathname.replace(/\/+$/, "") || "/";
+  const overlayHero = path === "/" || path === "/tools" || path === "/pricing";
   const [isLoggedIn, setIsLoggedIn] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 

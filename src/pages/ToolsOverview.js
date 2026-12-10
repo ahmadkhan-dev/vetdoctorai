@@ -182,12 +182,12 @@ const ToolsOverview = () => {
       <ToolsHero onSearch={setQuery} />
 
       <main id="tools-grid" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-20">
-        <div className="text-center max-w-3xl mx-auto mb-14">
-          <p className="text-sm font-bold tracking-[0.14em] uppercase text-[#a16207] mb-3">
+        <div className="text-center max-w-5xl mx-auto mb-2">
+          <p className="text-sm font-bold tracking-[0.14em] uppercase text-[#a16207] mb-2">
             Comprehensive directory
           </p>
-          <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 tracking-tight leading-tight mb-4">
-            19 Clinical &amp; Diagnostic AI Engines
+          <h2 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-gray-900 tracking-tight leading-tight mb-2 whitespace-nowrap">
+            {tools.length} Clinical &amp; Diagnostic AI Engines
           </h2>
           <p className="text-lg text-gray-600 leading-relaxed">
             Browse specialized modules calibrated across small animals, equines, and herds. Select any tool to simulate diagnostic workflow or export health summaries.
