@@ -156,13 +156,48 @@
   }
 }
 
+@media (max-width: 900px) {
+  .pricing-inventory {
+    margin-top: 1.15rem;
+    padding: 1.15rem 0.9rem 0.9rem;
+  }
+
+  .pricing-inventory h2 {
+    font-size: 1.1rem;
+  }
+
+  .pricing-inventory__lead {
+    font-size: 0.75rem;
+  }
+
+  .pricing-inventory__kicker {
+    font-size: 0.62rem;
+  }
+
+  .pricing-inventory__card h3 {
+    font-size: 0.9rem;
+  }
+}
+
 @media (max-width: 640px) {
   .pricing-inventory__grid {
     grid-template-columns: 1fr;
   }
 
   .pricing-inventory__card {
-    padding: 1.15rem 1rem;
+    padding: 0.9rem 0.85rem;
+  }
+
+  .pricing-inventory h2 {
+    font-size: 0.98rem;
+  }
+
+  .pricing-inventory__lead {
+    font-size: 0.7rem;
+  }
+
+  .pricing-inventory__card h3 {
+    font-size: 0.85rem;
   }
 }
 
@@ -170,9 +205,5 @@
   .pricing-inventory {
     padding-left: 0.85rem;
     padding-right: 0.85rem;
-  }
-
-  .pricing-inventory__card h3 {
-    font-size: 1.05rem;
   }
 }

@@ -40,10 +40,13 @@ function ToolsHero({ onSearch }) {
               setQuery(event.target.value);
               onSearch(event.target.value);
             }}
-              placeholder="Search tools (e.g. eye, ECG, dermatitis)"
+              placeholder="Search tools..."
               aria-label="Search diagnostic tools"
             />
-            <button type="submit">Explore AI Tools →</button>
+            <button type="submit">
+              <span className="tools-hero__search-cta-full">Explore AI Tools →</span>
+              <span className="tools-hero__search-cta-short">Search →</span>
+            </button>
           </form>
 
           <ul className="tools-hero__points">

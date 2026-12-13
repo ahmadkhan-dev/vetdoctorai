@@ -251,13 +251,27 @@
 
   .reviews-hero__title {
     max-width: none;
+    font-size: 1.3rem;
+  }
+
+  .reviews-hero__text {
+    font-size: 0.78rem;
+    line-height: 1.45;
   }
 }
 
 @media (max-width: 640px) {
+  .reviews-hero__title {
+    font-size: 1.15rem;
+  }
+
+  .reviews-hero__text {
+    font-size: 0.72rem;
+  }
+
   .reviews-hero__badge {
-    font-size: 0.65rem;
-    padding: 0.4rem 0.75rem;
+    font-size: 0.6rem;
+    padding: 0.35rem 0.65rem;
     white-space: normal;
     line-height: 1.35;
   }

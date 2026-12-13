@@ -48,11 +48,32 @@
 .symptom-checker .sc-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 0.9rem;
+  gap: 0.75rem 0.9rem;
+  align-items: start;
+  margin-bottom: 0.35rem;
+}
+
+.symptom-checker .sc-grid--animal {
+  align-items: end;
 }
 
 .symptom-checker .sc-field {
-  margin: 0 0 0.9rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  margin: 0;
+  min-width: 0;
+}
+
+.symptom-checker .sc-field--full {
+  grid-column: 1 / -1;
+}
+
+.symptom-checker .sc-field > input,
+.symptom-checker .sc-field > select,
+.symptom-checker .sc-field > .sc-two,
+.symptom-checker .sc-field > .sc-inline {
+  width: 100%;
 }
 
 .symptom-checker .sc-field label,
@@ -171,12 +192,19 @@
 
 .symptom-checker .sc-inline {
   display: flex;
+  align-items: stretch;
   gap: 0.5rem;
+}
+
+.symptom-checker .sc-inline input {
+  flex: 1 1 auto;
+  min-width: 0;
 }
 
 .symptom-checker .sc-inline select {
   width: 5.5rem;
   flex-shrink: 0;
+  height: auto;
 }
 
 .symptom-checker .sc-med {
@@ -427,14 +455,188 @@
 }
 
 @media (max-width: 900px) {
-  .symptom-checker .sc-grid,
-  .symptom-checker .sc-two,
+  .symptom-checker__panel {
+    padding: 1rem 0.85rem 1.15rem;
+    border-radius: 1rem;
+  }
+
+  .symptom-checker__intro {
+    margin-bottom: 0.85rem;
+    font-size: 0.78rem;
+    line-height: 1.4;
+  }
+
+  .symptom-checker h2 {
+    margin: 1rem 0 0.5rem;
+    padding-bottom: 0.3rem;
+    font-size: 0.88rem;
+  }
+
+  .symptom-checker .sc-hint,
+  .symptom-checker .sc-hint--flags {
+    margin: 0 0 0.45rem;
+    font-size: 0.7rem;
+  }
+
+  .symptom-checker .sc-flags {
+    padding: 0.7rem 0.7rem;
+    border-radius: 0.75rem;
+  }
+
+  /* Emergency chips: short = 2-col, long = full width */
+  .symptom-checker .sc-choices.sc-red {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.35rem;
+  }
+
+  .symptom-checker .sc-choices.sc-red label {
+    width: 100%;
+    min-width: 0;
+    padding: 0.4rem 0.5rem;
+    font-size: 0.68rem;
+    line-height: 1.25;
+    border-radius: 0.65rem;
+  }
+
+  .symptom-checker .sc-choices.sc-red label.is-wide {
+    grid-column: 1 / -1;
+  }
+
+  .symptom-checker .sc-choices:not(.sc-red) {
+    gap: 0.35rem;
+  }
+
+  .symptom-checker .sc-choices:not(.sc-red) label {
+    padding: 0.38rem 0.55rem;
+    font-size: 0.7rem;
+  }
+
+  /* Keep Step 2+ fields in 2x2 on mobile */
+  .symptom-checker .sc-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.55rem 0.5rem;
+    align-items: end;
+  }
+
+  .symptom-checker .sc-grid--animal {
+    align-items: end;
+  }
+
+  .symptom-checker .sc-two {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.35rem;
+  }
+
   .symptom-checker .sc-med {
     grid-template-columns: 1fr;
+    gap: 0.4rem;
+  }
+
+  .symptom-checker .sc-field {
+    margin: 0;
+  }
+
+  .symptom-checker .sc-field--full {
+    grid-column: 1 / -1;
+  }
+
+  .symptom-checker .sc-field label,
+  .symptom-checker legend {
+    margin-bottom: 0.28rem;
+    font-size: 0.7rem;
+  }
+
+  .symptom-checker input,
+  .symptom-checker select,
+  .symptom-checker textarea {
+    padding: 0.5rem 0.55rem;
+    font-size: 0.72rem;
+    border-radius: 0.6rem;
+  }
+
+  .symptom-checker input::placeholder,
+  .symptom-checker textarea::placeholder {
+    font-size: 0.68rem;
+  }
+
+  .symptom-checker textarea {
+    min-height: 4.25rem;
+  }
+
+  .symptom-checker fieldset {
+    margin-bottom: 0.55rem;
   }
 
   .symptom-checker .sc-inline {
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
+  }
+
+  .symptom-checker .sc-inline select {
+    width: 4.25rem;
+  }
+
+  .symptom-checker .sc-alert {
+    margin-top: 0.55rem;
+    padding: 0.7rem 0.75rem;
+    font-size: 0.72rem;
+  }
+
+  .symptom-checker .sc-alert b {
+    font-size: 0.8rem;
+  }
+
+  .symptom-checker .sc-consent {
+    margin: 0.75rem 0 0.65rem;
+    padding: 0.65rem 0.7rem;
+    font-size: 0.7rem;
+  }
+
+  .symptom-checker .sc-acts {
+    gap: 0.45rem;
+    margin-top: 0.75rem;
+  }
+
+  .symptom-checker .sc-acts button {
+    min-width: 0;
+    padding: 0.6rem 0.7rem;
+    font-size: 0.75rem;
+  }
+
+  .symptom-checker .sc-link {
+    font-size: 0.72rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .symptom-checker__intro {
+    font-size: 0.72rem;
+  }
+
+  .symptom-checker h2 {
+    font-size: 0.82rem;
+  }
+
+  .symptom-checker .sc-choices.sc-red label {
+    font-size: 0.64rem;
+    padding: 0.35rem 0.45rem;
+  }
+
+  .symptom-checker .sc-field label,
+  .symptom-checker legend {
+    font-size: 0.66rem;
+  }
+
+  .symptom-checker input,
+  .symptom-checker select,
+  .symptom-checker textarea {
+    font-size: 0.68rem;
+    padding: 0.45rem 0.5rem;
+  }
+
+  .symptom-checker input::placeholder,
+  .symptom-checker textarea::placeholder {
+    font-size: 0.64rem;
   }
 }
 

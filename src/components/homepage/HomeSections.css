@@ -1031,9 +1031,110 @@
   }
 }
 
+@media (max-width: 900px) {
+  .home-block {
+    padding: 1.65rem 1.1rem;
+  }
+
+  .home-block__head {
+    margin-bottom: 1rem;
+  }
+
+  .home-tools__head,
+  .home-reviews__head,
+  .home-faq__head {
+    margin-bottom: 0.85rem;
+    gap: 0.65rem;
+  }
+
+  .home-tools__cta {
+    margin-top: 0.85rem;
+  }
+
+  .home-reviews__cta {
+    margin-bottom: 1rem;
+  }
+
+  .home-plan-grid,
+  .home-tool-list,
+  .home-answers__cards {
+    gap: 0.65rem;
+  }
+
+  .home-sections h2 {
+    font-size: 1.05rem;
+  }
+
+  .home-sections h3 {
+    font-size: 0.9rem;
+  }
+
+  .home-kicker {
+    font-size: 0.62rem;
+  }
+
+  .home-answers h2,
+  .home-tools__head h2,
+  .home-reviews__head h2,
+  .home-faq__head h2,
+  .home-pocket__intro h2 {
+    font-size: 1.05rem;
+  }
+
+  .home-lead,
+  .home-block__head p,
+  .home-answers__side p,
+  .home-tools__head > p,
+  .home-reviews__head > p,
+  .home-faq__head > p,
+  .home-answer-card p,
+  .home-tool-card__body > p,
+  .home-faq__item p {
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+
+  .home-answer-card h3,
+  .home-tool-card__body h3 {
+    font-size: 0.9rem;
+  }
+
+  .home-plan__price {
+    font-size: 1.25rem;
+  }
+
+  .home-plan ul li {
+    font-size: 0.72rem;
+  }
+
+  .home-plan a,
+  .home-tools__cta a,
+  .home-reviews__cta a {
+    font-size: 0.75rem;
+    padding: 0.5rem 0.9rem;
+    min-height: 2.35rem;
+  }
+
+  .home-review-card blockquote {
+    font-size: 0.85rem;
+  }
+}
+
 @media (max-width: 640px) {
   .home-block {
-    padding: 2.75rem 1rem;
+    padding: 1.25rem 0.9rem;
+  }
+
+  .home-block__head {
+    margin-bottom: 0.75rem;
+  }
+
+  .home-tools__cta {
+    margin-top: 0.65rem;
+  }
+
+  .home-reviews__cta {
+    margin-bottom: 0.75rem;
   }
 
   .home-plan-grid {
@@ -1041,15 +1142,51 @@
   }
 
   .home-answer-card {
-    padding: 1rem;
+    padding: 0.85rem;
   }
 
   .home-tool-card {
-    padding: 0.7rem;
-    border-radius: 1.1rem;
+    padding: 0.65rem;
+    border-radius: 1rem;
   }
 
+  .home-sections h2,
+  .home-answers h2,
+  .home-tools__head h2,
+  .home-reviews__head h2,
+  .home-faq__head h2,
+  .home-pocket__intro h2 {
+    font-size: 0.95rem;
+  }
+
+  .home-sections h3,
+  .home-answer-card h3,
+  .home-tool-card__body h3,
   .home-pocket__card--always h3 {
-    font-size: clamp(1.25rem, 6vw, 1.6rem);
+    font-size: 0.85rem;
+  }
+
+  .home-lead,
+  .home-block__head p,
+  .home-answers__side p,
+  .home-tools__head > p,
+  .home-reviews__head > p,
+  .home-faq__head > p,
+  .home-answer-card p,
+  .home-tool-card__body > p,
+  .home-faq__item p {
+    font-size: 0.7rem;
+  }
+
+  .home-review-card blockquote {
+    font-size: 0.78rem;
+  }
+
+  .home-plan a,
+  .home-tools__cta a,
+  .home-reviews__cta a {
+    font-size: 0.7rem;
+    padding: 0.42rem 0.8rem;
+    min-height: 2.15rem;
   }
 }

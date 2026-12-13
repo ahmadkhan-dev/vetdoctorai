@@ -634,18 +634,27 @@
 
 /* Tablet / phone — stack + tighten chips (ToolTheme already stacks feature-content ≤1024) */
 @media (max-width: 900px) {
-  .tool-page .feature-card.xr-tool {
-    padding: 1.25rem 1rem !important;
+  .xr-tool .xr-step {
+    font-size: 0.88rem;
+    margin-top: 0.85rem;
+  }
+
+  .xr-tool .xr-hint {
+    font-size: 0.7rem;
   }
 
   .xr-tool .xr-chip {
-    font-size: 0.78rem;
-    padding: 0.42rem 0.7rem;
+    font-size: 0.7rem;
+    padding: 0.38rem 0.55rem;
   }
 
   .xr-tool .xr-grid,
   .xr-tool .xr-grid--3,
-  .xr-tool .xr-grid--age,
+  .xr-tool .xr-grid--age {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.55rem 0.5rem;
+  }
+
   .xr-tool .xr-previews {
     grid-template-columns: 1fr;
   }
@@ -657,23 +666,25 @@
   .xr-tool .xr-inline select {
     width: 100%;
   }
+
+  .xr-tool .xr-drop {
+    min-height: 7rem;
+    padding: 0.85rem 0.7rem;
+  }
 }
 
-@media (max-width: 480px) {
-  .tool-page .feature-card.xr-tool {
-    padding: 1.1rem 0.85rem !important;
-    border-radius: 1.1rem !important;
-  }
-
+@media (max-width: 640px) {
   .xr-tool .xr-step {
-    font-size: 0.98rem;
+    font-size: 0.82rem;
   }
 
   .xr-tool .xr-chip {
-    font-size: 0.74rem;
-    padding: 0.4rem 0.6rem;
+    font-size: 0.66rem;
+    padding: 0.35rem 0.45rem;
   }
+}
 
+@media (max-width: 480px) {
   .xr-tool .xr-drop {
     min-height: 6rem;
     padding: 0.85rem 0.65rem;

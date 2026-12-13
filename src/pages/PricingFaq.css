@@ -129,10 +129,33 @@
   font-weight: 800;
 }
 
+@media (max-width: 900px) {
+  .pricing-faq h2 {
+    font-size: 1.1rem;
+  }
+
+  .pricing-faq__lead {
+    font-size: 0.75rem;
+  }
+
+  .pricing-faq__kicker {
+    font-size: 0.62rem;
+  }
+}
+
 @media (max-width: 700px) {
   .pricing-faq__sales {
     flex-direction: column;
     align-items: stretch;
     text-align: center;
   }
+
+  .pricing-faq h2 {
+    font-size: 0.98rem;
+  }
+
+  .pricing-faq__lead {
+    font-size: 0.7rem;
+  }
 }
+/* testing */

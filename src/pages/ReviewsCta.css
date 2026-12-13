@@ -168,16 +168,39 @@
   .reviews-cta__trust span {
     white-space: normal;
   }
+
+  .reviews-cta__title {
+    font-size: 1.1rem;
+  }
+
+  .reviews-cta__text {
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+
+  .reviews-cta__btn {
+    font-size: 0.75rem;
+    padding: 0.5rem 0.9rem;
+    min-height: 2.35rem;
+  }
 }
 
 @media (max-width: 700px) {
   .reviews-cta {
-    padding-bottom: 3.25rem;
+    padding-bottom: 1.5rem;
   }
 
   .reviews-cta__card {
-    padding: 2.5rem 1.25rem 1.75rem;
-    border-radius: 1.4rem;
+    padding: 1.75rem 1rem 1.35rem;
+    border-radius: 1.2rem;
+  }
+
+  .reviews-cta__title {
+    font-size: 0.98rem;
+  }
+
+  .reviews-cta__text {
+    font-size: 0.7rem;
   }
 
   .reviews-cta__actions {

@@ -121,5 +121,27 @@
 
   .pricing-support h2 {
     max-width: none;
+    font-size: 1.1rem;
+  }
+
+  .pricing-support__lead,
+  .pricing-support p {
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+
+  .pricing-support__kicker {
+    font-size: 0.62rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .pricing-support h2 {
+    font-size: 0.98rem;
+  }
+
+  .pricing-support__lead,
+  .pricing-support p {
+    font-size: 0.7rem;
   }
 }

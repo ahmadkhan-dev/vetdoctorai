@@ -200,17 +200,133 @@
 }
 
 @media (max-width: 900px) {
+  .tools-sandbox {
+    margin-top: 2rem;
+  }
+
   .tools-sandbox__stage {
     grid-template-columns: 1fr;
+    gap: 0.65rem;
+    padding: 0.55rem;
+    border-radius: 1rem;
+  }
+
+  .tools-sandbox__kicker {
+    font-size: 0.58rem;
+    padding: 0.22rem 0.5rem;
+    margin-bottom: 0.45rem;
   }
 
   .tools-sandbox h2 {
     max-width: none;
+    font-size: 1.15rem;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+  }
+
+  .tools-sandbox__lead {
+    margin: 0.45rem 0 0.85rem;
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+
+  .tools-sandbox__stage img {
+    min-height: 180px;
+    border-radius: 0.75rem;
+  }
+
+  .tools-sandbox__result {
+    padding: 0.75rem;
+    border-radius: 0.85rem;
+  }
+
+  .tools-sandbox__result header span {
+    font-size: 0.58rem;
+  }
+
+  .tools-sandbox__result header em {
+    font-size: 0.62rem;
+    padding: 0.15rem 0.45rem;
+  }
+
+  .tools-sandbox__finding {
+    gap: 0.5rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .tools-sandbox__eye {
+    width: 1.9rem;
+    height: 1.9rem;
+    border-radius: 0.55rem;
+    font-size: 0.8rem;
+  }
+
+  .tools-sandbox__finding strong {
+    font-size: 0.78rem;
+  }
+
+  .tools-sandbox__finding span {
+    font-size: 0.65rem;
+  }
+
+  .tools-sandbox__urgency {
+    margin-bottom: 0.55rem;
+  }
+
+  .tools-sandbox__urgency span {
+    font-size: 0.58rem;
+  }
+
+  .tools-sandbox__urgency b {
+    font-size: 0.78rem;
+  }
+
+  .tools-sandbox__result p,
+  .tools-sandbox__action {
+    font-size: 0.7rem;
+    line-height: 1.4;
+  }
+
+  .tools-sandbox__buttons {
+    gap: 0.4rem;
+  }
+
+  .tools-sandbox__buttons a {
+    font-size: 0.7rem;
+    padding: 0.55rem 0.7rem;
   }
 }
 
 @media (max-width: 768px) {
   .tools-sandbox__result header {
     display: flex;
+  }
+}
+
+@media (max-width: 640px) {
+  .tools-sandbox {
+    margin-top: 1.5rem;
+  }
+
+  .tools-sandbox h2 {
+    font-size: 1rem;
+  }
+
+  .tools-sandbox__lead {
+    font-size: 0.7rem;
+    margin-bottom: 0.7rem;
+  }
+
+  .tools-sandbox__stage img {
+    min-height: 150px;
+  }
+
+  .tools-sandbox__finding strong {
+    font-size: 0.72rem;
+  }
+
+  .tools-sandbox__result p,
+  .tools-sandbox__action {
+    font-size: 0.65rem;
   }
 }

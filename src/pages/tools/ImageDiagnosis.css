@@ -518,12 +518,129 @@
 }
 
 @media (max-width: 900px) {
+  .skin-analyzer__panel {
+    padding: 1rem 0.85rem 1.15rem;
+    border-radius: 1rem;
+  }
+
+  .skin-analyzer__brand {
+    font-size: 0.72rem;
+    margin-bottom: 0.55rem;
+  }
+
+  .skin-analyzer__sos,
+  .skin-analyzer__disc {
+    padding: 0.6rem 0.7rem;
+    font-size: 0.72rem;
+    margin-bottom: 0.55rem;
+  }
+
+  .skin-analyzer h2 {
+    margin: 1rem 0 0.45rem;
+    font-size: 0.88rem;
+  }
+
+  .skin-analyzer h2 .n {
+    width: 1.25rem;
+    height: 1.25rem;
+    font-size: 0.7rem;
+  }
+
+  .skin-analyzer .sk-hint {
+    margin: 0 0 0.45rem;
+    font-size: 0.7rem;
+  }
+
+  .skin-analyzer .sk-drop {
+    min-height: 7.5rem;
+    padding: 0.85rem 0.7rem;
+    border-radius: 0.85rem;
+  }
+
+  .skin-analyzer .sk-drop strong {
+    font-size: 0.8rem;
+  }
+
+  .skin-analyzer .sk-drop span,
+  .skin-analyzer .sk-drop small {
+    font-size: 0.68rem;
+  }
+
   .skin-analyzer .sk-grid,
-  .skin-analyzer .sk-grid3,
+  .skin-analyzer .sk-grid3 {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.55rem 0.5rem;
+  }
+
   .skin-analyzer .sk-previews,
   .skin-analyzer .sk-flags,
   .skin-analyzer .sk-actions {
     grid-template-columns: 1fr;
+  }
+
+  .skin-analyzer label {
+    font-size: 0.7rem;
+    margin-bottom: 0.28rem;
+  }
+
+  .skin-analyzer input,
+  .skin-analyzer select,
+  .skin-analyzer textarea {
+    padding: 0.5rem 0.55rem;
+    font-size: 0.72rem;
+    border-radius: 0.6rem;
+  }
+
+  .skin-analyzer textarea {
+    min-height: 4.25rem;
+  }
+
+  .skin-analyzer .sk-chips {
+    gap: 0.35rem;
+  }
+
+  .skin-analyzer .sk-chips label {
+    padding: 0.38rem 0.55rem;
+    font-size: 0.7rem;
+  }
+
+  .skin-analyzer .sk-consent,
+  .skin-analyzer .sk-check {
+    font-size: 0.7rem;
+    padding: 0.65rem 0.7rem;
+  }
+
+  .skin-analyzer .sk-go,
+  .skin-analyzer .sk-pdf {
+    font-size: 0.75rem;
+    padding: 0.6rem 0.7rem;
+  }
+
+  .skin-analyzer .sk-note {
+    font-size: 0.68rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .skin-analyzer h2 {
+    font-size: 0.82rem;
+  }
+
+  .skin-analyzer .sk-hint,
+  .skin-analyzer label {
+    font-size: 0.66rem;
+  }
+
+  .skin-analyzer input,
+  .skin-analyzer select,
+  .skin-analyzer textarea {
+    font-size: 0.68rem;
+    padding: 0.45rem 0.5rem;
+  }
+
+  .skin-analyzer .sk-chips label {
+    font-size: 0.66rem;
+    padding: 0.35rem 0.45rem;
   }
 }
 

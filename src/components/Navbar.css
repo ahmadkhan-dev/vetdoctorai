@@ -278,9 +278,25 @@
     height: 4.75rem;
   }
 
+  .site-nav__cta,
+  .site-nav__mobile-cta {
+    font-size: 0.75rem;
+    padding: 0.5rem 0.9rem;
+    min-height: 2.35rem;
+  }
+
   .site-nav__mobile-link,
   .site-nav__mobile-cta {
-    min-height: 2.75rem;
+    min-height: 2.35rem;
+  }
+
+  .site-nav__mobile-link {
+    font-size: 0.78rem;
+  }
+
+  .site-nav__toggle {
+    width: 2.15rem;
+    height: 2.15rem;
   }
 }
 

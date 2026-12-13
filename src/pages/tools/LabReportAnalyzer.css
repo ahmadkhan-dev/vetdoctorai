@@ -457,21 +457,148 @@
 }
 
 @media (max-width: 900px) {
+  .lab-analyzer__panel {
+    padding: 1rem 0.85rem 1.15rem;
+    border-radius: 1rem;
+  }
+
+  .lab-analyzer__brand {
+    font-size: 0.72rem;
+    margin-bottom: 0.55rem;
+  }
+
+  .lab-analyzer__disc,
+  .lab-analyzer__sos {
+    padding: 0.6rem 0.7rem;
+    font-size: 0.72rem;
+    margin-bottom: 0.55rem;
+  }
+
+  .lab-analyzer h2 {
+    margin: 1rem 0 0.45rem;
+    font-size: 0.88rem;
+  }
+
+  .lab-analyzer h2 .n {
+    width: 1.25rem;
+    height: 1.25rem;
+    font-size: 0.7rem;
+  }
+
+  .lab-analyzer .la-hint {
+    margin: 0 0 0.45rem;
+    font-size: 0.7rem;
+  }
+
   .lab-analyzer .la-grid,
-  .lab-analyzer .la-g3,
+  .lab-analyzer .la-g3 {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.55rem 0.5rem;
+  }
+
+  .lab-analyzer .la-g4 {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem 0.45rem;
+  }
+
+  .lab-analyzer .la-g4 .la-field {
+    margin: 0;
+    min-width: 0;
+  }
+
   .lab-analyzer .la-flags,
   .lab-analyzer .la-actions {
     grid-template-columns: 1fr;
   }
 
+  .lab-analyzer .la-field label,
+  .lab-analyzer legend {
+    font-size: 0.68rem;
+    margin-bottom: 0.22rem;
+    line-height: 1.25;
+  }
+
+  .lab-analyzer .la-field small {
+    font-size: 0.6rem;
+    line-height: 1.25;
+  }
+
+  .lab-analyzer input,
+  .lab-analyzer select,
+  .lab-analyzer textarea {
+    padding: 0.5rem 0.55rem;
+    font-size: 0.72rem;
+    border-radius: 0.6rem;
+  }
+
+  .lab-analyzer textarea {
+    min-height: 4.25rem;
+  }
+
+  .lab-analyzer .la-drop {
+    min-height: 7.5rem;
+    padding: 0.85rem 0.7rem;
+    border-radius: 0.85rem;
+  }
+
+  .lab-analyzer .la-drop strong {
+    font-size: 0.8rem;
+  }
+
+  .lab-analyzer .la-drop span {
+    font-size: 0.68rem;
+  }
+
+  .lab-analyzer .la-consent,
+  .lab-analyzer .la-check {
+    font-size: 0.7rem;
+    padding: 0.65rem 0.7rem;
+  }
+
+  .lab-analyzer .la-go,
+  .lab-analyzer .la-pdf {
+    font-size: 0.75rem;
+    padding: 0.6rem 0.7rem;
+  }
+
+  .lab-analyzer .la-note {
+    font-size: 0.68rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .lab-analyzer h2 {
+    font-size: 0.82rem;
+  }
+
+  .lab-analyzer .la-hint,
+  .lab-analyzer .la-field label,
+  .lab-analyzer legend {
+    font-size: 0.64rem;
+  }
+
+  .lab-analyzer input,
+  .lab-analyzer select,
+  .lab-analyzer textarea {
+    font-size: 0.68rem;
+    padding: 0.45rem 0.5rem;
+  }
+
+  /* Step 3 values — keep 2×2 on phones */
   .lab-analyzer .la-g4 {
     grid-template-columns: 1fr 1fr;
+    gap: 0.45rem 0.4rem;
+  }
+
+  .lab-analyzer .la-g4 .la-field small {
+    font-size: 0.56rem;
   }
 }
 
 @media (max-width: 480px) {
   .lab-analyzer .la-g4 {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.4rem 0.35rem;
   }
 }
 

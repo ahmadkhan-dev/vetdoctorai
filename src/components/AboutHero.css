@@ -180,13 +180,13 @@
 
   .about-hero h1 {
     margin: 1rem 0 0.65rem;
-    font-size: clamp(1.65rem, 6vw, 2.35rem);
-    line-height: 1.1;
+    font-size: 1.3rem;
+    line-height: 1.15;
   }
 
   .about-hero__content > p {
-    font-size: 0.9rem;
-    line-height: 1.5;
+    font-size: 0.78rem;
+    line-height: 1.45;
   }
 
   .about-hero__actions {
@@ -195,8 +195,9 @@
   }
 
   .about-hero__btn {
-    padding: 0.7rem 1rem;
-    font-size: 0.88rem;
+    padding: 0.5rem 0.9rem;
+    font-size: 0.75rem;
+    min-height: 2.35rem;
   }
 
   .about-hero__stats {
@@ -255,13 +256,13 @@
 
   .about-hero h1 {
     margin: 0.85rem 0 0.55rem;
-    font-size: 1.55rem;
+    font-size: 1.15rem;
     letter-spacing: -0.03em;
   }
 
   .about-hero__content > p {
-    font-size: 0.84rem;
-    line-height: 1.45;
+    font-size: 0.72rem;
+    line-height: 1.4;
   }
 
   .about-hero__actions {
@@ -273,8 +274,9 @@
   .about-hero__btn {
     justify-content: center;
     width: 100%;
-    font-size: 0.84rem;
-    padding: 0.65rem 0.9rem;
+    font-size: 0.7rem;
+    padding: 0.42rem 0.8rem;
+    min-height: 2.15rem;
   }
 
   .about-hero__stats {
@@ -1149,5 +1151,61 @@
   .about-care h2,
   .about-care__banner span {
     max-width: none;
+  }
+
+  .about-founder,
+  .about-creds,
+  .about-pillars,
+  .about-care {
+    padding-top: 1.5rem !important;
+    padding-bottom: 1.5rem !important;
+  }
+
+  .about-founder h2,
+  .about-creds h2,
+  .about-pillars h2,
+  .about-care h2,
+  .about-founder__copy h2 {
+    font-size: 1.1rem !important;
+    line-height: 1.2;
+  }
+
+  .about-founder__copy p,
+  .about-pillars__lead,
+  .about-creds__head p,
+  .about-care p {
+    font-size: 0.75rem !important;
+    line-height: 1.4;
+  }
+
+  .about-founder__kicker,
+  .about-creds__kicker,
+  .about-pillar__kicker {
+    font-size: 0.62rem !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .about-founder,
+  .about-creds,
+  .about-pillars,
+  .about-care {
+    padding-top: 1.15rem !important;
+    padding-bottom: 1.15rem !important;
+  }
+
+  .about-founder h2,
+  .about-creds h2,
+  .about-pillars h2,
+  .about-care h2,
+  .about-founder__copy h2 {
+    font-size: 0.98rem !important;
+  }
+
+  .about-founder__copy p,
+  .about-pillars__lead,
+  .about-creds__head p,
+  .about-care p {
+    font-size: 0.7rem !important;
   }
 }

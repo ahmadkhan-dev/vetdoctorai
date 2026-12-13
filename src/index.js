@@ -12,6 +12,7 @@ import "@fontsource/poppins/400.css";
 import "@fontsource/poppins/600.css";
 import "@fontsource/poppins/700.css";
 import "./index.css";
+import "./style/mobile-type.css";
 import App from "./App";
 import reportWebVitals from "./reportWebVitals";
 import "./i18n";

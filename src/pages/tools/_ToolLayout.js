@@ -96,7 +96,7 @@ export default function ToolLayout({ icon: _icon, title, subtitle, children, abo
             </div>
 
             {about && (
-              <section className="mt-16 bg-white p-8 md:p-12 rounded-3xl shadow-sm border border-gray-100">
+              <section className="tool-about mt-8 md:mt-16 bg-white p-5 md:p-12 rounded-2xl md:rounded-3xl shadow-sm border border-gray-100">
                 {about}
               </section>
             )}

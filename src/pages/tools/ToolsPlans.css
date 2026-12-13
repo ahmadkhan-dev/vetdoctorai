@@ -218,10 +218,33 @@
 }
 
 @media (max-width: 900px) {
+  .tools-plans {
+    margin-top: 2rem;
+  }
+
+  .tools-plans__kicker {
+    font-size: 0.6rem;
+    margin-bottom: 0.35rem;
+  }
+
+  .tools-plans h2 {
+    font-size: 1.15rem;
+    line-height: 1.15;
+    max-width: none;
+  }
+
+  .tools-plans__lead {
+    margin: 0.45rem auto 1rem;
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+
   .tools-plans__grid,
   .tools-plans__bar {
     grid-template-columns: 1fr;
     display: grid;
+    gap: 0.65rem;
+    padding-top: 0.4rem;
   }
 
   .tools-plans h2,
@@ -230,16 +253,93 @@
     min-height: 0;
   }
 
+  .tools-plan {
+    padding: 0.9rem 0.85rem 0.8rem;
+    border-radius: 1rem;
+  }
+
   .tools-plan__popular {
     position: static;
     transform: none;
     width: fit-content;
-    margin: 0 auto 0.6rem;
+    margin: 0 auto 0.5rem;
+    font-size: 0.62rem;
+    padding: 0.22rem 0.55rem;
+  }
+
+  .tools-plan header strong {
+    font-size: 0.82rem;
+  }
+
+  .tools-plan header span {
+    font-size: 0.6rem;
+  }
+
+  .tools-plan__price b {
+    font-size: 1.85rem;
+  }
+
+  .tools-plan__price em {
+    font-size: 0.72rem;
+  }
+
+  .tools-plan > p:not(.tools-plan__price):not(.tools-plan__popular) {
+    font-size: 0.72rem;
+    margin-bottom: 0.65rem;
+    line-height: 1.4;
+  }
+
+  .tools-plan li {
+    font-size: 0.72rem;
+    margin-bottom: 0.35rem;
+  }
+
+  .tools-plan > a {
+    font-size: 0.75rem;
+    padding: 0.6rem 0.85rem;
+  }
+
+  .tools-plans__bar {
+    margin-top: 0.75rem;
+    padding: 0.7rem 0.8rem;
+    border-radius: 0.85rem;
+  }
+
+  .tools-plans__bar p {
+    font-size: 0.75rem;
+  }
+
+  .tools-plans__bar span,
+  .tools-plans__bar a {
+    font-size: 0.68rem;
   }
 }
 
 @media (max-width: 768px) {
   .tools-plan header {
     display: flex;
+  }
+}
+
+@media (max-width: 640px) {
+  .tools-plans {
+    margin-top: 1.5rem;
+  }
+
+  .tools-plans h2 {
+    font-size: 1rem;
+  }
+
+  .tools-plans__lead {
+    font-size: 0.7rem;
+  }
+
+  .tools-plan__price b {
+    font-size: 1.65rem;
+  }
+
+  .tools-plan > p:not(.tools-plan__price):not(.tools-plan__popular),
+  .tools-plan li {
+    font-size: 0.68rem;
   }
 }

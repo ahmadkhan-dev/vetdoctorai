@@ -143,8 +143,9 @@ const ChipGroup = ({ items, values, onChange, multiple, red }) => (
   <div className={`sc-choices${red ? " sc-red" : ""}`}>
     {items.map((item) => {
       const on = multiple ? values.includes(item) : values === item;
+      const wide = item.length > 28;
       return (
-        <label key={item} className={on ? "is-on" : ""}>
+        <label key={item} className={`${on ? "is-on" : ""}${wide ? " is-wide" : ""}`.trim()}>
           <input
             type={multiple ? "checkbox" : "radio"}
             checked={on}
@@ -402,7 +403,7 @@ Rules: educational triage only, not a diagnosis. Prefer caution. If serious sign
 
                 <section className="sc-flags" aria-labelledby="sc-emergency">
                   <h2 id="sc-emergency">Step 1: Emergency check</h2>
-                  <p className="sc-hint" style={{ margin: "0 0 10px", fontSize: 14 }}>
+                  <p className="sc-hint sc-hint--flags">
                     Tick anything happening right now.
                   </p>
                   <ChipGroup items={FLAGS} values={flags} onChange={setFlags} multiple red />
@@ -419,7 +420,7 @@ Rules: educational triage only, not a diagnosis. Prefer caution. If serious sign
 
                 <form onSubmit={handleSubmit} noValidate>
                   <h2>Step 2: Animal information</h2>
-                  <div className="sc-grid">
+                  <div className="sc-grid sc-grid--animal">
                     <div className="sc-field">
                       <label htmlFor="sc-species">Species</label>
                       <select id="sc-species" value={species} onChange={(e) => setSpecies(e.target.value)}>
@@ -428,16 +429,16 @@ Rules: educational triage only, not a diagnosis. Prefer caution. If serious sign
                         ))}
                       </select>
                     </div>
-                    {species === "Other" && (
-                      <div className="sc-field">
-                        <label htmlFor="sc-other">Which species?</label>
-                        <input id="sc-other" value={otherSpecies} onChange={(e) => setOtherSpecies(e.target.value)} placeholder="e.g. Camel, Donkey" />
-                      </div>
-                    )}
                     <div className="sc-field">
                       <label htmlFor="sc-breed">Breed</label>
                       <input id="sc-breed" value={breed} onChange={(e) => setBreed(e.target.value)} placeholder={BREED_HINT[species]} />
                     </div>
+                    {species === "Other" && (
+                      <div className="sc-field sc-field--full">
+                        <label htmlFor="sc-other">Which species?</label>
+                        <input id="sc-other" value={otherSpecies} onChange={(e) => setOtherSpecies(e.target.value)} placeholder="e.g. Camel, Donkey" />
+                      </div>
+                    )}
                     <div className="sc-field">
                       <label htmlFor="sc-sex">Sex</label>
                       <select id="sc-sex" value={sex} onChange={(e) => setSex(e.target.value)}>
@@ -447,7 +448,7 @@ Rules: educational triage only, not a diagnosis. Prefer caution. If serious sign
                       </select>
                     </div>
                     <div className="sc-field">
-                      <label htmlFor="sc-neuter">Neutered / spayed / castrated?</label>
+                      <label htmlFor="sc-neuter">Neutered / spayed?</label>
                       <select id="sc-neuter" value={neuter} onChange={(e) => setNeuter(e.target.value)}>
                         <option>Yes</option>
                         <option>No</option>
@@ -457,23 +458,20 @@ Rules: educational triage only, not a diagnosis. Prefer caution. If serious sign
                     <div className="sc-field">
                       <label>Age</label>
                       <div className="sc-two">
-                        <input type="number" min="0" max="60" placeholder="Years" value={ageYears} onChange={(e) => setAgeYears(e.target.value)} />
-                        <input type="number" min="0" max="11" placeholder="Months" value={ageMonths} onChange={(e) => setAgeMonths(e.target.value)} />
+                        <input type="number" min="0" max="60" placeholder="Years" value={ageYears} onChange={(e) => setAgeYears(e.target.value)} aria-label="Age years" />
+                        <input type="number" min="0" max="11" placeholder="Months" value={ageMonths} onChange={(e) => setAgeMonths(e.target.value)} aria-label="Age months" />
                       </div>
                     </div>
                     <div className="sc-field">
                       <label htmlFor="sc-wt">Body weight</label>
                       <div className="sc-inline">
                         <input id="sc-wt" type="number" min="0" step="0.1" placeholder="e.g. 12.5" value={weight} onChange={(e) => setWeight(e.target.value)} />
-                        <select value={weightUnit} onChange={(e) => setWeightUnit(e.target.value)}>
+                        <select value={weightUnit} onChange={(e) => setWeightUnit(e.target.value)} aria-label="Weight unit">
                           <option>kg</option>
                           <option>lb</option>
                         </select>
                       </div>
                     </div>
-                  </div>
-
-                  <div className="sc-grid">
                     <div className="sc-field">
                       <label htmlFor="sc-lives">Lives</label>
                       <select id="sc-lives" value={lives} onChange={(e) => setLives(e.target.value)}>
@@ -484,7 +482,7 @@ Rules: educational triage only, not a diagnosis. Prefer caution. If serious sign
                       </select>
                     </div>
                     <div className="sc-field">
-                      <label htmlFor="sc-vax">Vaccination status</label>
+                      <label htmlFor="sc-vax">Vaccination</label>
                       <select id="sc-vax" value={vaccination} onChange={(e) => setVaccination(e.target.value)}>
                         <option>Up to date</option>
                         <option>Partly</option>
@@ -492,8 +490,8 @@ Rules: educational triage only, not a diagnosis. Prefer caution. If serious sign
                         <option>Unknown</option>
                       </select>
                     </div>
-                    <div className="sc-field">
-                      <label htmlFor="sc-prev">Parasite prevention (flea, tick, worm, heartworm)</label>
+                    <div className="sc-field sc-field--full">
+                      <label htmlFor="sc-prev">Parasite prevention (flea, tick, worm)</label>
                       <select id="sc-prev" value={prevention} onChange={(e) => setPrevention(e.target.value)}>
                         <option>Regular</option>
                         <option>Irregular</option>
@@ -501,14 +499,14 @@ Rules: educational triage only, not a diagnosis. Prefer caution. If serious sign
                         <option>Unknown</option>
                       </select>
                     </div>
-                    <div className="sc-field">
+                    <div className="sc-field sc-field--full">
                       <label htmlFor="sc-diet">Diet and any recent change</label>
                       <input id="sc-diet" value={diet} onChange={(e) => setDiet(e.target.value)} placeholder="e.g. dry food, new brand last week" />
                     </div>
-                  </div>
-                  <div className="sc-field">
-                    <label htmlFor="sc-hist">Known conditions, allergies, travel, other sick animals (optional)</label>
-                    <input id="sc-hist" value={history} onChange={(e) => setHistory(e.target.value)} />
+                    <div className="sc-field sc-field--full">
+                      <label htmlFor="sc-hist">Known conditions, allergies, travel (optional)</label>
+                      <input id="sc-hist" value={history} onChange={(e) => setHistory(e.target.value)} placeholder="Optional notes" />
+                    </div>
                   </div>
 
                   <h2>Step 3: Symptoms</h2>

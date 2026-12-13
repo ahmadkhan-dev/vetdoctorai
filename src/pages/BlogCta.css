@@ -280,15 +280,36 @@
   .blog-cta__urgent-actions {
     min-width: 0;
   }
+
+  .blog-cta__newsletter-title,
+  .blog-cta__urgent-copy h2 {
+    font-size: 1.1rem;
+  }
+
+  .blog-cta__newsletter-text,
+  .blog-cta__urgent-copy > p:last-child {
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
 }
 
 @media (max-width: 640px) {
   .blog-cta {
-    padding: 0.5rem 1rem 3.5rem;
+    padding: 0.5rem 1rem 1.5rem;
   }
 
   .blog-cta__newsletter {
-    padding: 2.35rem 1.15rem 1.85rem;
+    padding: 1.75rem 1rem 1.35rem;
+  }
+
+  .blog-cta__newsletter-title,
+  .blog-cta__urgent-copy h2 {
+    font-size: 0.98rem;
+  }
+
+  .blog-cta__newsletter-text,
+  .blog-cta__urgent-copy > p:last-child {
+    font-size: 0.7rem;
   }
 
   .blog-cta__form {
